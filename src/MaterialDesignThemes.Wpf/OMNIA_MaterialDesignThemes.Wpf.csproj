@@ -5,13 +5,14 @@
     <UseWPF>true</UseWPF>
     <MDIXVersion Condition="$(MDIXVersion) == '' Or $(MDIXVersion) == '*Undefined*'">1.0.1</MDIXVersion>
     <MDIXVersion>$([System.Text.RegularExpressions.Regex]::Replace("$(MDIXVersion)", "-ci\d+$", ""))</MDIXVersion>
-    <AssemblyTitle>MaterialDesignThemes.Wpf</AssemblyTitle>
-    <Product>MaterialDesignColors.Wpf</Product>
+    <AssemblyTitle>OMNIA_MaterialDesignThemes.Wpf</AssemblyTitle>
+    <Product>OMNIA_MaterialDesignColors.Wpf</Product>
     <Description>Material Design in XAML Toolkit - WPF Themes</Description>
     <Version>$(MDIXVersion)</Version>
     <AssemblyVersion>$(MDIXVersion)</AssemblyVersion>
     <NoWarn>CS1591;CS1574</NoWarn>
     <DocumentationFile>bin\$(Configuration)\MaterialDesignThemes.Wpf.xml</DocumentationFile>
+    <AssemblyOriginatorKeyFile>..\..\omnia.snk</AssemblyOriginatorKeyFile>
     
     <!-- Package Properties -->
     <PackageId>MaterialDesignThemes</PackageId>
@@ -38,7 +39,7 @@
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\MaterialDesignColors.Wpf\MaterialDesignColors.Wpf.csproj" />
+    <ProjectReference Include="..\MaterialDesignColors.Wpf\OMNIA_MaterialDesignColors.Wpf.csproj" />
   </ItemGroup>
 
   <!-- This passes the environment variable values into assembly attributes that can be read in code -->

@@ -67,8 +67,8 @@ public static class ThemeAssist
     {
         return theme switch
         {
-            BaseTheme.Light => "pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Light.xaml",
-            BaseTheme.Dark => "pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Dark.xaml",
+            BaseTheme.Light => "pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Light.xaml",
+            BaseTheme.Dark => "pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Dark.xaml",
             _ => null,
         };
     }

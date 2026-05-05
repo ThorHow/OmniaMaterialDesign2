@@ -1,16 +1,17 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
   <PropertyGroup>
     <RootNamespace>MaterialDesignColors</RootNamespace>
-    <AssemblyName>MaterialDesignColors</AssemblyName>
+    <AssemblyName>OMNIA_MaterialDesignColors</AssemblyName>
     <TargetFrameworks>net462;net8.0-windows;net10.0-windows</TargetFrameworks>
     <UseWPF>true</UseWPF>
     <MDIXColorsVersion Condition="$(MDIXColorsVersion) == '' Or $(MDIXColorsVersion) == '*Undefined*'">1.0.1</MDIXColorsVersion>
     <MDIXColorsVersion>$([System.Text.RegularExpressions.Regex]::Replace("$(MDIXColorsVersion)", "-ci\d+$", ""))</MDIXColorsVersion>
-    <AssemblyTitle>MaterialDesignColors.Wpf</AssemblyTitle>
-    <Product>MaterialDesignColors.Wpf</Product>
+    <AssemblyTitle>OMNIA_MaterialDesignColors.Wpf</AssemblyTitle>
+    <Product>OMNIA_MaterialDesignColors.Wpf</Product>
     <Description>Material Design in XAML Toolkit - Colors</Description>
     <Version>$(MDIXColorsVersion)</Version>
     <AssemblyVersion>$(MDIXColorsVersion)</AssemblyVersion>
+    <AssemblyOriginatorKeyFile>..\..\omnia.snk</AssemblyOriginatorKeyFile>
     
     <!-- Package Properties -->
     <PackageId>MaterialDesignColors</PackageId>

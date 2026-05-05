@@ -5,12 +5,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Folder Name="/Demos/">
-    <Project Path="src/MahMaterialDragablzMashUp/MahAppsDragablzDemo.csproj" />
-    <Project Path="src/MainDemo.Wpf/MaterialDesignDemo.csproj" />
-    <Project Path="src/MaterialDesign3.Demo.Wpf/MaterialDesign3Demo.csproj" />
-    <Project Path="src/MaterialDesignDemo.Shared/MaterialDesignDemo.Shared.csproj" />
-  </Folder>
+  <Folder Name="/Demos/" />
   <Folder Name="/Solution Items/">
     <File Path=".config/dotnet-tools.json" />
     <File Path=".editorconfig" />
@@ -43,12 +38,6 @@
     <File Path="src/web/PaletteBuilder.html" />
     <File Path="src/web/scripts/PaletteBuilder.js" />
   </Folder>
-  <Project Path="src/MaterialDesignColors.Wpf/MaterialDesignColors.Wpf.csproj" />
-  <Project Path="src/MaterialDesignThemes.MahApps/MaterialDesignThemes.MahApps.csproj" />
-  <Project Path="src/MaterialDesignThemes.Wpf/MaterialDesignThemes.Wpf.csproj" />
-  <Project Path="tests/MaterialDesignColors.Wpf.Tests/MaterialDesignColors.Wpf.Tests.csproj" />
-  <Project Path="tests/MaterialDesignThemes.UITests/MaterialDesignThemes.UITests.csproj">
-    <BuildDependency Project="src/MainDemo.Wpf/MaterialDesignDemo.csproj" />
-  </Project>
-  <Project Path="tests/MaterialDesignThemes.Wpf.Tests/MaterialDesignThemes.Wpf.Tests.csproj" />
+  <Project Path="src/MaterialDesignColors.Wpf/OMNIA_MaterialDesignColors.Wpf.csproj" />
+  <Project Path="src/MaterialDesignThemes.Wpf/OMNIA_MaterialDesignThemes.Wpf.csproj" />
 </Solution>

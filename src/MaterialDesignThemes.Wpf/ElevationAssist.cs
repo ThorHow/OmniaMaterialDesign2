@@ -26,7 +26,7 @@ internal static class ElevationInfo
 
     static ElevationInfo()
     {
-        const string shadowsUri = "pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Shadows.xaml";
+        const string shadowsUri = "pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Shadows.xaml";
         var resourceDictionary = new ResourceDictionary { Source = new Uri(shadowsUri, UriKind.Absolute) };
 
         ShadowsDictionary = new Dictionary<Elevation, DropShadowEffect?>

@@ -6,7 +6,7 @@
              xmlns:local="clr-namespace:MaterialDesignDemo"
              xmlns:materialDesign="clr-namespace:MaterialDesignThemes.Wpf;assembly=MaterialDesignThemes.Wpf"
              xmlns:converters="clr-namespace:MaterialDesignThemes.Wpf.Converters;assembly=MaterialDesignThemes.Wpf"
-             xmlns:materialDesignColors="clr-namespace:MaterialDesignColors;assembly=MaterialDesignColors"
+             xmlns:materialDesignColors="clr-namespace:MaterialDesignColors;assembly=OMNIA_MaterialDesignColors"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              d:DataContext="{d:DesignInstance domain:PaletteSelectorViewModel}"
              d:DesignHeight="300"

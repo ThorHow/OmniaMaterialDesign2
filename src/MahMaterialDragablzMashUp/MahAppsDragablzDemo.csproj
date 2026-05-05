@@ -12,9 +12,8 @@
     <SignAssembly>false</SignAssembly>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\MaterialDesignColors.Wpf\MaterialDesignColors.Wpf.csproj" />
-    <ProjectReference Include="..\MaterialDesignThemes.MahApps\MaterialDesignThemes.MahApps.csproj" />
-    <ProjectReference Include="..\MaterialDesignThemes.Wpf\MaterialDesignThemes.Wpf.csproj" />
+    <ProjectReference Include="..\MaterialDesignColors.Wpf\OMNIA_MaterialDesignColors.Wpf.csproj" />
+    <ProjectReference Include="..\MaterialDesignThemes.Wpf\OMNIA_MaterialDesignThemes.Wpf.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\ProfilePic.jpg" />

@@ -7,7 +7,7 @@ public class MaterialDesignFontExtension : MarkupExtension
 {
     private static readonly Lazy<FontFamily> _roboto
         = new Lazy<FontFamily>(() =>
-            new FontFamily(new Uri("pack://application:,,,/MaterialDesignThemes.Wpf;component/Resources/Roboto/"), "./#Roboto"));
+            new FontFamily(new Uri("pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Resources/Roboto/"), "./#Roboto"));
 
     public override object ProvideValue(IServiceProvider serviceProvider)
     {
