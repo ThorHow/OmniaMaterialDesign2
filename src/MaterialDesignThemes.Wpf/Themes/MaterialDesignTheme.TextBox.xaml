@@ -177,9 +177,9 @@
                                 SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}"
                                 UseLayoutRounding="{TemplateBinding UseLayoutRounding}"
                                 VerticalScrollBarVisibility="Hidden">
-                      <b:Interaction.Behaviors>
+                      <!--<b:Interaction.Behaviors>
                         <behaviorsInternal:TextBoxHorizontalScrollBarBehavior TargetScrollBar="{Binding ElementName=CustomScrollBar}" TargetScrollBarVisibility="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=HorizontalScrollBarVisibility}" />
-                      </b:Interaction.Behaviors>
+                      </b:Interaction.Behaviors>-->
                     </ScrollViewer>
 
                     <wpf:SmartHint x:Name="Hint"
