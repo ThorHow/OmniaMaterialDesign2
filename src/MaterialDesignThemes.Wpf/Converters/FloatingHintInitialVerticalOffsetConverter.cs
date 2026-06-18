@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Windows.Data;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 /// <summary>
 /// This converter is used to apply an initial vertical offset (downwards) of the floating hint in the case where the

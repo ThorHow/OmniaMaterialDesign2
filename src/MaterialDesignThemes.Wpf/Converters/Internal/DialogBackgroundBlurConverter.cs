@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using System.Windows.Data;
 using System.Windows.Media.Effects;
 
-namespace MaterialDesignThemes.Wpf.Converters.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters.Internal;
 
 public sealed class DialogBackgroundBlurConverter : IMultiValueConverter
 {

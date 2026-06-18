@@ -1,6 +1,6 @@
 ﻿using System.Windows.Documents;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public static partial class HintProxyFabric
 {

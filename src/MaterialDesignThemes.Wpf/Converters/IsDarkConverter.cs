@@ -1,9 +1,9 @@
 ﻿using System.Globalization;
 using System.Windows.Data;
 using System.Windows.Media;
-using MaterialDesignColors.ColorManipulation;
+using OMNIA_MaterialDesignColors.ColorManipulation;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 public class IsDarkConverter : IValueConverter
 {

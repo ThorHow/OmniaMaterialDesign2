@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class YellowSwatch : ISwatch
 {
 	public static Color Yellow50 { get; } = (Color)ColorConverter.ConvertFromString("#FFFDE7");

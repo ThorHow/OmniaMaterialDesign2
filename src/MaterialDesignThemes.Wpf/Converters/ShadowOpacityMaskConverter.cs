@@ -3,7 +3,7 @@ using System.Windows.Data;
 using System.Windows.Media;
 using System.Windows.Media.Effects;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 public class ShadowOpacityMaskConverter : IMultiValueConverter
 {

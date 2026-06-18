@@ -1,6 +1,6 @@
-using MaterialDesignColors;
+using OMNIA_MaterialDesignColors;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Provides full information about a palette.

@@ -1,7 +1,7 @@
 ﻿
-using MaterialDesignThemes.Wpf.Behaviors.Internal;
+using OMNIA_MaterialDesignThemes2.Wpf.Behaviors.Internal;
 
-namespace MaterialDesignThemes.Wpf.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Internal;
 
 public class PaddedBringIntoViewStackPanel : StackPanel
 {

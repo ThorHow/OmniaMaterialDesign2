@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// User a colour zone to easily switch the background and foreground colours, from selected Material Design palette or custom ones.

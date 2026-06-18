@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class LightGreenSwatch : ISwatch
 {
 	public static Color LightGreen50 { get; } = (Color)ColorConverter.ConvertFromString("#F1F8E9");

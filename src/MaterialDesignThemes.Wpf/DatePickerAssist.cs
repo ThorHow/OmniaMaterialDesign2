@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [Obsolete("This class is obsolete and will be removed in a future version. Please use the TextFieldAssist equivalents instead. For OutlinedBorderInactiveThickness, simply use DatePicker.BorderThickness property instead.")]
 public static class DatePickerAssist

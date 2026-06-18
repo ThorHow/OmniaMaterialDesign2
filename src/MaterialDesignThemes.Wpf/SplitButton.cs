@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplatePart(Name = PopupBoxPartName, Type = typeof(PopupBox))]
 [TemplatePart(Name = RightButtonPartName, Type = typeof(Button))]

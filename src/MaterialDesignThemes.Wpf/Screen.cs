@@ -3,7 +3,7 @@ using System.Runtime.Versioning;
 using System.Threading;
 using Microsoft.Win32;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 ///<summary>
 /// Represents a display device or multiple display devices on a single system.

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MaterialDesignColors.Properties; 
+namespace OMNIA_MaterialDesignColors.Properties; 
 using System;
 
 
@@ -39,7 +39,7 @@ internal class Resources {
     internal static global::System.Resources.ResourceManager ResourceManager {
         get {
             if (object.ReferenceEquals(resourceMan, null)) {
-                global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("MaterialDesignColors.Properties.Resources", typeof(Resources).Assembly);
+                global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("OMNIA_MaterialDesignColors.Properties.Resources", typeof(Resources).Assembly);
                 resourceMan = temp;
             }
             return resourceMan;

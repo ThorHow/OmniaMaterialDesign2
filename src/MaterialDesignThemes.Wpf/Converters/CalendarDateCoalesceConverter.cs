@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Windows.Data;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 /// <summary>
 /// Help us format the content of a header button in a calendar.

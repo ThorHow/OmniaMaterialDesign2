@@ -1,6 +1,6 @@
 using System.Windows.Data;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public class DataGridComboBoxColumn : System.Windows.Controls.DataGridComboBoxColumn
 {

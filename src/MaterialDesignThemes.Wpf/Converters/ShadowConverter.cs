@@ -2,7 +2,7 @@ using System.Globalization;
 using System.Windows.Data;
 using System.Windows.Media.Effects;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 public class ShadowConverter : IValueConverter
 {

@@ -5,7 +5,7 @@
 //------------------------------------------------------------------------------
 
 #nullable enable
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 partial class Theme
 {

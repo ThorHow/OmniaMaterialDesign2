@@ -2,7 +2,7 @@
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 
-namespace MaterialDesignThemes.Wpf.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Internal;
 
 public class TreeListViewItemsCollection : ObservableCollection<object?>
 {

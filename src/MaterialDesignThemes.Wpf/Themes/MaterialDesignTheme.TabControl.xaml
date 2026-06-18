@@ -1,14 +1,14 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:converters="clr-namespace:MaterialDesignThemes.Wpf.Converters"
-                    xmlns:convertersInternal="clr-namespace:MaterialDesignThemes.Wpf.Converters.Internal"
-                    xmlns:internal="clr-namespace:MaterialDesignThemes.Wpf.Internal"
-                    xmlns:behaviorsInternal="clr-namespace:MaterialDesignThemes.Wpf.Behaviors.Internal"
+                    xmlns:converters="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters"
+                    xmlns:convertersInternal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters.Internal"
+                    xmlns:internal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Internal"
+                    xmlns:behaviorsInternal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Behaviors.Internal"
                     xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
-                    xmlns:wpf="clr-namespace:MaterialDesignThemes.Wpf">
+                    xmlns:wpf="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf">
 
   <ResourceDictionary.MergedDictionaries>
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.TextBlock.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TextBlock.xaml" />
   </ResourceDictionary.MergedDictionaries>
 
   <Style x:Key="FocusVisual">

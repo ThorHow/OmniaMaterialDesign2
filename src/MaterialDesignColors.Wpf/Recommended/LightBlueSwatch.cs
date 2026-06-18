@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class LightBlueSwatch : ISwatch
 {
 	public static Color LightBlue50 { get; } = (Color)ColorConverter.ConvertFromString("#E1F5FE");

@@ -1,13 +1,13 @@
 ﻿using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [MarkupExtensionReturnType(typeof(FontFamily))]
 public class RobotoFontExtension : MarkupExtension
 {
     private static readonly Lazy<FontFamily> _roboto
         = new Lazy<FontFamily>(() =>
-            new FontFamily(new Uri("pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Resources/Roboto/"), "./#Roboto"));
+            new FontFamily(new Uri("pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Resources/Roboto/"), "./#Roboto"));
 
     public override object ProvideValue(IServiceProvider serviceProvider)
     {

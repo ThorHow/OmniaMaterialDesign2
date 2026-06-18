@@ -1,4 +1,4 @@
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Enumeration of options for how a floating hint should align with respect to a prefix/suffix

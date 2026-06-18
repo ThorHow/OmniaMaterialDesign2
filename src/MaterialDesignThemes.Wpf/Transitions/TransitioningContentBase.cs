@@ -3,7 +3,7 @@ using System.ComponentModel;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
 
-namespace MaterialDesignThemes.Wpf.Transitions;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Transitions;
 
 public class TransitioningContentBase : ContentControl, ITransitionEffectSubject
 {

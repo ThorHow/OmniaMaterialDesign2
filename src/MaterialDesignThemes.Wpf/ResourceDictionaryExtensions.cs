@@ -1,14 +1,14 @@
 ﻿using System.Windows.Media;
 using System.Windows.Media.Animation;
-using MaterialDesignColors;
-using MaterialDesignColors.ColorManipulation;
+using OMNIA_MaterialDesignColors;
+using OMNIA_MaterialDesignColors.ColorManipulation;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public static partial class ResourceDictionaryExtensions
 {
-    private const string CurrentThemeKey = nameof(MaterialDesignThemes) + "." + nameof(CurrentThemeKey);
-    private const string ThemeManagerKey = nameof(MaterialDesignThemes) + "." + nameof(ThemeManagerKey);
+    private const string CurrentThemeKey = nameof(OMNIA_MaterialDesignThemes2) + "." + nameof(CurrentThemeKey);
+    private const string ThemeManagerKey = nameof(OMNIA_MaterialDesignThemes2) + "." + nameof(ThemeManagerKey);
 
     public static void SetTheme(this ResourceDictionary resourceDictionary, Theme theme)
     {
@@ -69,9 +69,9 @@ public static partial class ResourceDictionaryExtensions
 
         foreach (object? key in resourceDictionary.Keys)
         {
-            if (resourceDictionary[key] is MaterialDesignColors.StaticResourceExtension staticResource)
+            if (resourceDictionary[key] is OMNIA_MaterialDesignColors.StaticResourceExtension staticResource)
             {
-                resourceDictionary[key] = new MaterialDesignColors.StaticResourceExtension(staticResource.ResourceKey);
+                resourceDictionary[key] = new OMNIA_MaterialDesignColors.StaticResourceExtension(staticResource.ResourceKey);
             }
         }
     }

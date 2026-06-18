@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using Calendar = System.Windows.Controls.Calendar;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public class MaterialDateDisplay : Control
 {

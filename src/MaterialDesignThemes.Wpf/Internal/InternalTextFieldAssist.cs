@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf.Internal;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf.Internal;
 
 public static class InternalTextFieldAssist
 {

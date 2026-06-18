@@ -1,7 +1,7 @@
 ﻿using System.Windows.Media;
-using MaterialDesignColors;
+using OMNIA_MaterialDesignColors;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public class BundledTheme : ResourceDictionary, IMaterialDesignThemeDictionary
 {
@@ -69,11 +69,11 @@ public class BundledTheme : ResourceDictionary, IMaterialDesignThemeDictionary
         // only perform the registry lookup if needed, and only once
         Lazy<Color?> accentColor = new(Theme.GetSystemAccentColor);
 
-        Color colorPrimary = primaryColor == MaterialDesignColors.PrimaryColor.Inherit
+        Color colorPrimary = primaryColor == OMNIA_MaterialDesignColors.PrimaryColor.Inherit
                               ? (accentColor.Value ?? default)
                               : SwatchHelper.Lookup[(MaterialDesignColor)primaryColor];
 
-        Color colorSecondary = secondaryColor == MaterialDesignColors.SecondaryColor.Inherit
+        Color colorSecondary = secondaryColor == OMNIA_MaterialDesignColors.SecondaryColor.Inherit
                               ? (accentColor.Value ?? default)
                               : SwatchHelper.Lookup[(MaterialDesignColor)secondaryColor];
 

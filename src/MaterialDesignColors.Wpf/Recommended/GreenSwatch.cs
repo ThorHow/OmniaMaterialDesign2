@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class GreenSwatch : ISwatch
 {
 	public static Color Green50 { get; } = (Color)ColorConverter.ConvertFromString("#E8F5E9");

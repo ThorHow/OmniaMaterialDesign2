@@ -3,22 +3,41 @@
   <PropertyGroup>
     <TargetFrameworks>net462;net8.0-windows;net10.0-windows</TargetFrameworks>
     <UseWPF>true</UseWPF>
-    <MDIXVersion Condition="$(MDIXVersion) == '' Or $(MDIXVersion) == '*Undefined*'">1.0.1</MDIXVersion>
+    <MDIXVersion Condition="$(MDIXVersion) == '' Or $(MDIXVersion) == '*Undefined*'">2.0.0</MDIXVersion>
     <MDIXVersion>$([System.Text.RegularExpressions.Regex]::Replace("$(MDIXVersion)", "-ci\d+$", ""))</MDIXVersion>
-    <AssemblyTitle>OMNIA_MaterialDesignThemes.Wpf</AssemblyTitle>
-    <Product>OMNIA_MaterialDesignColors.Wpf</Product>
+    <AssemblyTitle>OMNIA_MaterialDesignThemes2.Wpf</AssemblyTitle>
+    <Product>OMNIA_MaterialDesignThemes2.Wpf</Product>
     <Description>Material Design in XAML Toolkit - WPF Themes</Description>
     <Version>$(MDIXVersion)</Version>
     <AssemblyVersion>$(MDIXVersion)</AssemblyVersion>
     <NoWarn>CS1591;CS1574</NoWarn>
-    <DocumentationFile>bin\$(Configuration)\MaterialDesignThemes.Wpf.xml</DocumentationFile>
-    <AssemblyOriginatorKeyFile>..\..\omnia.snk</AssemblyOriginatorKeyFile>
+    <DocumentationFile>bin\$(Configuration)\OMNIA_MaterialDesignThemes2.Wpf.xml</DocumentationFile>
+    <AssemblyOriginatorKeyFile>D:\00 NotOneDrive\06 Utveckling\OmniaMaterialDesign2\omnia.snk</AssemblyOriginatorKeyFile>
     
     <!-- Package Properties -->
-    <PackageId>MaterialDesignThemes</PackageId>
+    <PackageId>OMNIA_MaterialDesignThemes2</PackageId>
     <Title>Material Design Themes XAML Resources</Title>
     <PackageDescription>ResourceDictionary instances containing Material Design templates and styles for WPF controls in .NET.</PackageDescription>
     <PackageTags>WPF XAML Material Design Theme Colour Color UI UX</PackageTags>
+    <AssemblyName>OMNIA_MaterialDesignThemes2.Wpf</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net462|AnyCPU'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net8.0-windows|AnyCPU'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-windows|AnyCPU'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net462|AnyCPU'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net8.0-windows|AnyCPU'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-windows|AnyCPU'">
+    <DebugType>none</DebugType>
   </PropertyGroup>
   <ItemGroup>
     <Resource Include="Resources\Roboto\*.ttf" />
@@ -39,7 +58,7 @@
     <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\MaterialDesignColors.Wpf\OMNIA_MaterialDesignColors.Wpf.csproj" />
+    <ProjectReference Include="..\MaterialDesignColors.Wpf\MaterialDesignColors.Wpf.csproj" />    
   </ItemGroup>
 
   <!-- This passes the environment variable values into assembly attributes that can be read in code -->

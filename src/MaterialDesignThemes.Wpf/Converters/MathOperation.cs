@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf.Converters;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 public enum MathOperation
 {

@@ -1,7 +1,7 @@
 ﻿using System.Windows.Media;
-using MaterialDesignColors.Recommended;
+using OMNIA_MaterialDesignColors.Recommended;
 
-namespace MaterialDesignColors;
+namespace OMNIA_MaterialDesignColors;
 
 public static class SwatchHelper
 {

@@ -2,7 +2,7 @@
 using System.Globalization;
 #endif
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public class NumericUpDown
 #if NET8_0_OR_GREATER

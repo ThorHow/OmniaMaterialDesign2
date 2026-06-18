@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Provides shorthand to initialise a new <see cref="SnackbarMessageQueue"/> for a <see cref="Snackbar"/>.

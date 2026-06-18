@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignColors;
+﻿namespace OMNIA_MaterialDesignColors;
 
 /// <summary>
 /// Implements a markup extension that supports static (XAML load time) resource references made from XAML.

@@ -1,6 +1,6 @@
 using System.Windows.Threading;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Allows an open dialog to be managed. Use is only permitted during a single display operation.

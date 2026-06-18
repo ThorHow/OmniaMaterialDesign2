@@ -2,7 +2,7 @@
 using System.Windows.Threading;
 using Microsoft.Xaml.Behaviors;
 
-namespace MaterialDesignThemes.Wpf.Behaviors;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Behaviors;
 
 /// <summary>
 /// Behavior exposing the <see cref="TextBox.LineCount"/> (non-DP) as attached properties which are bindable from XAML.

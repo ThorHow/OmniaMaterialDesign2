@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class DeepPurpleSwatch : ISwatch
 {
 	public static Color DeepPurple50 { get; } = (Color)ColorConverter.ConvertFromString("#EDE7F6");

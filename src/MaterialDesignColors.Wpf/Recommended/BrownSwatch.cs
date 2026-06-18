@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class BrownSwatch : ISwatch
 {
 	public static Color Brown50 { get; } = (Color)ColorConverter.ConvertFromString("#EFEBE9");

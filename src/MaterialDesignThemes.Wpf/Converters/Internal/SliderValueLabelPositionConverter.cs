@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using System.Windows.Data;
 
-namespace MaterialDesignThemes.Wpf.Converters.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters.Internal;
 
 [ValueConversion(typeof(double), typeof(double), ParameterType = typeof(Orientation))]
 public class SliderValueLabelPositionConverter : IValueConverter

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MaterialDesignColors.Properties; 
+namespace OMNIA_MaterialDesignColors.Properties; 
 
 
 [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]

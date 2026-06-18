@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class BlueSwatch : ISwatch
 {
 	public static Color Blue50 { get; } = (Color)ColorConverter.ConvertFromString("#E3F2FD");

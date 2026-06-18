@@ -1,7 +1,7 @@
 using System.Collections.Specialized;
 using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public static class DataGridAssist
 {

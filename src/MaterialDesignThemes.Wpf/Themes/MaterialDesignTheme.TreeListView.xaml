@@ -1,9 +1,9 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:converters="clr-namespace:MaterialDesignThemes.Wpf.Converters"
-                    xmlns:internalConverters="clr-namespace:MaterialDesignThemes.Wpf.Converters.Internal"
-                    xmlns:internal="clr-namespace:MaterialDesignThemes.Wpf.Internal"
-                    xmlns:wpf="clr-namespace:MaterialDesignThemes.Wpf">
+                    xmlns:converters="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters"
+                    xmlns:internalConverters="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters.Internal"
+                    xmlns:internal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Internal"
+                    xmlns:wpf="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf">
   <internalConverters:ViewIsGridViewConverter x:Key="ViewIsGridViewConverter" />
 
   <Style x:Key="MaterialDesignTreeListViewToggleButtonStyle" TargetType="{x:Type ToggleButton}">

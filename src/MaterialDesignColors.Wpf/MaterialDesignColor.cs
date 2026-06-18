@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignColors;
+﻿namespace OMNIA_MaterialDesignColors;
 
 public enum PrimaryColor
 {

@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using System.Windows.Data;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 [Obsolete("This class is obsolete and will be removed in a future version.")]
 public class TimeToVisibilityConverter : MarkupExtension, IValueConverter

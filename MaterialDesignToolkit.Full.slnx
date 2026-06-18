@@ -38,10 +38,14 @@
     <File Path="src/web/PaletteBuilder.html" />
     <File Path="src/web/scripts/PaletteBuilder.js" />
   </Folder>
-  <Project Path="src/MaterialDesignColors.Wpf/OMNIA_MaterialDesignColors.Wpf.csproj">
-    <Build Solution="Release|*" Project="false" />
+  <Project Path="src/MaterialDesignColors.Wpf/MaterialDesignColors.Wpf.csproj">
+    <Build Solution="Release|ARM" Project="false" />
+    <Build Solution="Release|x64" Project="false" />
+    <Build Solution="Release|x86" Project="false" />
   </Project>
-  <Project Path="src/MaterialDesignThemes.Wpf/OMNIA_MaterialDesignThemes.Wpf.csproj">
-    <Build Solution="Release|*" Project="false" />
+  <Project Path="src/MaterialDesignThemes.Wpf/MaterialDesignThemes.Wpf.csproj">
+    <Build Solution="Release|ARM" Project="false" />
+    <Build Solution="Release|x64" Project="false" />
+    <Build Solution="Release|x86" Project="false" />
   </Project>
 </Solution>

@@ -1,8 +1,8 @@
 ﻿using System.ComponentModel;
 using System.Windows.Media;
-using MaterialDesignThemes.Wpf.Converters;
+using OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Defines the content of a message within a <see cref="Snackbar"/>.  Primary content should be set via the 

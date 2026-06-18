@@ -25,9 +25,9 @@
   <files>
     <file src="..\..\build\MaterialDesign.Icon.png" target="images\" />
     <file src="..\..\README.md" target="docs\" />
-    <file src="bin\$configuration$\net462\MaterialDesignColors.*" target="lib\net462"
+    <file src="bin\$configuration$\net462\OMNIA_MaterialDesignColors.*" target="lib\net462"
       exclude="**\*.json" />
-    <file src="bin\$configuration$\net8.0-windows\MaterialDesignColors.*" target="lib\net8.0"
+    <file src="bin\$configuration$\net8.0-windows\OMNIA_MaterialDesignColors.*" target="lib\net8.0"
       exclude="**\*.json" />
   </files>
 </package>

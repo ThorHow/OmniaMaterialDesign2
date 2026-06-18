@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class CyanSwatch : ISwatch
 {
 	public static Color Cyan50 { get; } = (Color)ColorConverter.ConvertFromString("#E0F7FA");

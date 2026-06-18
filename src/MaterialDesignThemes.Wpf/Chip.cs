@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
 using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplatePart(Name = DeleteButtonPartName, Type = typeof(Button))]
 public class Chip : ButtonBase

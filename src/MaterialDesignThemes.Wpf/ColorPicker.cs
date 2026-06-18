@@ -1,7 +1,7 @@
 ﻿using System.Windows.Media;
-using MaterialDesignColors.ColorManipulation;
+using OMNIA_MaterialDesignColors.ColorManipulation;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplatePart(Name = HueSliderPartName, Type = typeof(Slider))]
 [TemplatePart(Name = SaturationBrightnessPickerPartName, Type = typeof(Canvas))]

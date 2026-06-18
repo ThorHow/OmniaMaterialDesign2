@@ -1,7 +1,7 @@
 param(
-  [string]$MDIXVersion = "1.0.0",
-  [string]$MDIXColorsVersion = "1.0.0",
-  [string]$MDIXMahAppsVersion = "1.0.0"
+  [string]$MDIXVersion = "2.0.0",
+  [string]$MDIXColorsVersion = "2.0.0",
+  [string]$MDIXMahAppsVersion = "2.0.0"
 )
 
 $year = [System.DateTime]::Now.ToString("yyyy")
@@ -22,7 +22,7 @@ function New-DotNetPackage {
 Push-Location "$(Join-Path $PSScriptRoot "..")"
 
 # Pack the projects
-New-DotNetPackage .\src\MaterialDesignColors.Wpf\MaterialDesignColors.Wpf.csproj $MDIXColorsVersion
+New-DotNetPackage .\src\OMNIA_MaterialDesignColors.Wpf\OMNIA_MaterialDesignColors.Wpf.csproj $MDIXColorsVersion
 New-DotNetPackage .\src\MaterialDesignThemes.Wpf\MaterialDesignThemes.Wpf.csproj $MDIXVersion
 New-DotNetPackage .\src\MaterialDesignThemes.MahApps\MaterialDesignThemes.MahApps.csproj $MDIXMahAppsVersion
 

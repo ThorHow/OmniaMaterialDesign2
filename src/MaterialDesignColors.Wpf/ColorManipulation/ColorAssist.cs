@@ -1,6 +1,6 @@
 ﻿using System.Windows.Media;
 
-namespace MaterialDesignColors.ColorManipulation;
+namespace OMNIA_MaterialDesignColors.ColorManipulation;
 
 public static class ColorAssist
 {

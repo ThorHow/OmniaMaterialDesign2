@@ -1,6 +1,6 @@
 using System.ComponentModel;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplateVisualState(GroupName = DirectionGroupName, Name = NoneStateName)]
 [TemplateVisualState(GroupName = DirectionGroupName, Name = AscendingStateName)]

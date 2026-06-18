@@ -1,9 +1,9 @@
 using System.Globalization;
 using System.Windows.Data;
 using System.Windows.Threading;
-using MaterialDesignThemes.Wpf.Converters;
+using OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplatePart(Name = ButtonPartName, Type = typeof(Button))]
 [TemplatePart(Name = PopupPartName, Type = typeof(Popup))]

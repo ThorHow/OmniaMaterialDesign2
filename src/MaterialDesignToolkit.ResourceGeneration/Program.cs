@@ -10,17 +10,17 @@ public class Program
     private const string PaletteJsonLocation = "Palette.json";
 
     // Legacy
-    private const string OldXamlFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.xaml";
-    private const string OldXamlNamedFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Named.xaml";
+    private const string OldXamlFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.xaml";
+    private const string OldXamlNamedFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Named.xaml";
 
 
-    private const string XamlPrimaryFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Primary.xaml";
-    private const string XamlSecondaryFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Secondary.xaml";
-    private const string XamlPrimaryNamedFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Named.Primary.xaml";
-    private const string XamlSecondaryNamedFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Named.Secondary.xaml";
+    private const string XamlPrimaryFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Primary.xaml";
+    private const string XamlSecondaryFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Secondary.xaml";
+    private const string XamlPrimaryNamedFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Named.Primary.xaml";
+    private const string XamlSecondaryNamedFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\MaterialDesignColor.{0}.Named.Secondary.xaml";
 
-    private const string RecommendedPrimaryFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\Recommended\Primary\MaterialDesignColor.{0}.xaml";
-    private const string RecommendedSecondaryFileFormat = @"..\..\..\..\MaterialDesignColors.Wpf\Themes\Recommended\Secondary\MaterialDesignColor.{0}.xaml";
+    private const string RecommendedPrimaryFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\Recommended\Primary\MaterialDesignColor.{0}.xaml";
+    private const string RecommendedSecondaryFileFormat = @"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Themes\Recommended\Secondary\MaterialDesignColor.{0}.xaml";
     private const string RecommendedPrimaryTemplateLocation = "RecommendedPrimaryTemplate.xaml";
     private const string RecommendedSecondaryTemplateLocation = "RecommendedSecondaryTemplate.xaml";
 
@@ -112,7 +112,7 @@ public class Program
 
             sb.AppendLine("using System.Windows.Media;");
             sb.AppendLine();
-            sb.AppendLine("namespace MaterialDesignColors.Recommended;");
+            sb.AppendLine("namespace OMNIA_MaterialDesignColors.Recommended;");
             sb.AppendLine($"public class {shortName}Swatch : ISwatch");
             sb.AppendLine("{");
             sb.Append(colors.ToString());
@@ -127,7 +127,7 @@ public class Program
             sb.AppendLine("\tpublic IEnumerable<Color> Hues => Lookup.Values;");
             sb.AppendLine("}"); // class
 
-            File.WriteAllText($@"..\..\..\..\MaterialDesignColors.Wpf\Recommended\{shortName}Swatch.cs",
+            File.WriteAllText($@"..\..\..\..\OMNIA_MaterialDesignColors.Wpf\Recommended\{shortName}Swatch.cs",
                 sb.ToString());
         }
     }

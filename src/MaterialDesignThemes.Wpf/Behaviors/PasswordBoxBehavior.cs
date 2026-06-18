@@ -1,6 +1,6 @@
 ﻿using Microsoft.Xaml.Behaviors;
 
-namespace MaterialDesignThemes.Wpf.Behaviors;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Behaviors;
 
 internal class PasswordBoxBehavior : Behavior<PasswordBox>
 {

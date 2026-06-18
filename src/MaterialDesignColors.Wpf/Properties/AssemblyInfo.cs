@@ -1,6 +1,6 @@
 ﻿using System.Runtime.InteropServices;
 [assembly: XmlnsPrefix("http://materialdesigninxaml.net/winfx/xaml/colors", "materialDesignColor")]
-[assembly: XmlnsDefinition("http://materialdesigninxaml.net/winfx/xaml/colors", "MaterialDesignColors.Wpf")]
+[assembly: XmlnsDefinition("http://materialdesigninxaml.net/winfx/xaml/colors", "OMNIA_MaterialDesignColors.Wpf")]
 
 // Setting ComVisible to false makes the types in this assembly not visible 
 // to COM components.  If you need to access a type in this assembly from 

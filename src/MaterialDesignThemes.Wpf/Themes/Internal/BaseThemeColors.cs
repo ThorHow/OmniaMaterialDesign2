@@ -1,6 +1,6 @@
 ﻿using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf.Themes.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Themes.Internal;
 
 public static class BaseThemeColors
 {

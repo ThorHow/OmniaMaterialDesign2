@@ -2,7 +2,7 @@
 using System.Windows.Data;
 using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf.Converters;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
 [Obsolete("This class is obsolete and will be removed in a future version.")]
 public class OutlinedStyleFloatingHintBackgroundConverter : IMultiValueConverter

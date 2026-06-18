@@ -1,6 +1,6 @@
 using Microsoft.Xaml.Behaviors;
 
-namespace MaterialDesignThemes.Wpf.Behaviors.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Behaviors.Internal;
 
 public class TextBoxHorizontalScrollBarBehavior : Behavior<ScrollViewer>
 {

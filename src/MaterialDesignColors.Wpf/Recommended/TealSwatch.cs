@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class TealSwatch : ISwatch
 {
 	public static Color Teal50 { get; } = (Color)ColorConverter.ConvertFromString("#E0F2F1");

@@ -7,9 +7,9 @@
 #nullable enable
 using System.Windows.Media;
 
-using MaterialDesignThemes.Wpf.Themes.Internal;
+using OMNIA_MaterialDesignThemes2.Wpf.Themes.Internal;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 static partial class ThemeExtensions
 {

@@ -1,8 +1,8 @@
 using System.Windows.Media;
-using MaterialDesignColors;
-using MaterialDesignColors.ColorManipulation;
+using OMNIA_MaterialDesignColors;
+using OMNIA_MaterialDesignColors.ColorManipulation;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public static partial class ThemeExtensions
 {

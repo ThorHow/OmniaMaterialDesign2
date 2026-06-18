@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class PinkSwatch : ISwatch
 {
 	public static Color Pink50 { get; } = (Color)ColorConverter.ConvertFromString("#FCE4EC");

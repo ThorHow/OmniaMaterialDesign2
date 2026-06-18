@@ -3,11 +3,11 @@ using System.Collections.Specialized;
 using System.Windows.Automation.Peers;
 using System.Windows.Data;
 
-using MaterialDesignThemes.Wpf.Automation.Peers;
-using MaterialDesignThemes.Wpf.Converters;
-using MaterialDesignThemes.Wpf.Internal;
+using OMNIA_MaterialDesignThemes2.Wpf.Automation.Peers;
+using OMNIA_MaterialDesignThemes2.Wpf.Converters;
+using OMNIA_MaterialDesignThemes2.Wpf.Internal;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 //TODO: Implement bindable property for getting selected items
 public class TreeListView : ListView

@@ -1,6 +1,6 @@
 ﻿using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf.Transitions;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Transitions;
 
 /// <summary>
 /// Multiplies a time span unit by the index of an item in a list.  

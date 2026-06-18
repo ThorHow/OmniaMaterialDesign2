@@ -2,7 +2,7 @@
 using System.Windows.Media.Animation;
 using System.Windows.Threading;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplateVisualState(GroupName = "CommonStates", Name = TemplateStateNormal)]
 [TemplateVisualState(GroupName = "CommonStates", Name = TemplateStateMousePressed)]

@@ -1,6 +1,6 @@
 ﻿using System.Windows.Threading;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [TemplatePart(Name = Plane3DPartName, Type = typeof(Plane3D))]
 [TemplateVisualState(GroupName = TemplateFlipGroupName, Name = TemplateFlippedStateName)]

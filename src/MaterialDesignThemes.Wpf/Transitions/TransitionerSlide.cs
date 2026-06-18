@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf.Transitions;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf.Transitions;
 
 /// <summary>
 /// Content control to host the content of an individual page within a <see cref="Transitioner"/>.

@@ -1,4 +1,4 @@
-﻿namespace MaterialDesignThemes.Wpf.Converters.CircularProgressBar;
+﻿namespace OMNIA_MaterialDesignThemes2.Wpf.Converters.CircularProgressBar;
 
 internal static class LocalEx
 {

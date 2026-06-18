@@ -1,7 +1,7 @@
 ﻿using System.Windows.Data;
-using MaterialDesignThemes.Wpf.Converters;
+using OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public enum ClockDisplayMode
 {

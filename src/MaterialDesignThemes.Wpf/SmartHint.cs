@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
-using MaterialDesignThemes.Wpf.Converters;
+using OMNIA_MaterialDesignThemes2.Wpf.Converters;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// A control that implement placeholder behavior. Can work as a simple placeholder either as a floating hint, see <see cref="UseFloating"/> property.

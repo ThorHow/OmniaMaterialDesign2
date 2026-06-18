@@ -1,6 +1,6 @@
 using System.Windows.Automation.Peers;
 
-namespace MaterialDesignThemes.Wpf.Automation.Peers;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Automation.Peers;
 
 public class TreeListViewAutomationPeer(TreeListView owner) : ListViewAutomationPeer(owner)
 {

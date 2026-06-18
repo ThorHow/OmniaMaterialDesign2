@@ -1,6 +1,6 @@
 ﻿using System.Globalization;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Provides culture-specific information about the format of calendar.

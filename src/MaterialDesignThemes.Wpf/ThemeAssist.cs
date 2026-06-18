@@ -1,6 +1,6 @@
 ﻿using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public static class ThemeAssist
 {
@@ -67,8 +67,8 @@ public static class ThemeAssist
     {
         return theme switch
         {
-            BaseTheme.Light => "pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Light.xaml",
-            BaseTheme.Dark => "pack://application:,,,/OMNIA_MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Dark.xaml",
+            BaseTheme.Light => "pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Light.xaml",
+            BaseTheme.Dark => "pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Dark.xaml",
             _ => null,
         };
     }

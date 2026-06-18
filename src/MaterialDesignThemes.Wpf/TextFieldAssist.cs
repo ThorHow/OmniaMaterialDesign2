@@ -1,7 +1,7 @@
 using System.Windows.Documents;
 using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// Helper properties for working with text fields.

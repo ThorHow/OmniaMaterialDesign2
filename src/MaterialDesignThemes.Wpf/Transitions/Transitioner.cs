@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace MaterialDesignThemes.Wpf.Transitions;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Transitions;
 
 /// <summary>
 /// The transitioner provides an easy way to move between content with a default in-place circular transition.

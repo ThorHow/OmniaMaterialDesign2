@@ -1,7 +1,7 @@
 using System.Windows.Media;
 using System.Windows.Media.Media3D;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 internal static class VisualTreeExtensions
 {

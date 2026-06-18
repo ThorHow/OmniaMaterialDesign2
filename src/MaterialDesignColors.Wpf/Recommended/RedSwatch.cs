@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class RedSwatch : ISwatch
 {
 	public static Color Red50 { get; } = (Color)ColorConverter.ConvertFromString("#FFEBEE");

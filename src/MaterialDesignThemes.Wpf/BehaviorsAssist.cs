@@ -1,6 +1,6 @@
 ﻿using Microsoft.Xaml.Behaviors;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /* This class is a copy of the StylizedBehaviors.cs from the MahApps.Metro repository with very few changes to it:
  * https://github.com/MahApps/MahApps.Metro/blob/6bce9f8733318a7f1f50ff112f834e917e766ae8/src/MahApps.Metro/Behaviors/StylizedBehaviors.cs

@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using System.Globalization;
 
-namespace MaterialDesignThemes.Wpf.Transitions;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Transitions;
 
 public class TransitionEffectTypeConverter : TypeConverter
 {

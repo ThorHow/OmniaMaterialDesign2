@@ -1,8 +1,8 @@
 ﻿using System.Collections;
 using System.Collections.Specialized;
-using MaterialDesignThemes.Wpf.Internal;
+using OMNIA_MaterialDesignThemes2.Wpf.Internal;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [System.Diagnostics.DebuggerDisplay("Container for {DataContext}")]
 [TemplatePart(Name = ContentPresenterPart, Type = typeof(TreeListViewContentPresenter))]

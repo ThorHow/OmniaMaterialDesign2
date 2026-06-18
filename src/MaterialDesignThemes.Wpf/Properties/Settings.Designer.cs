@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MaterialDesignThemes.Wpf.Properties; 
+namespace OMNIA_MaterialDesignThemes2.Wpf.Properties; 
 
 
 [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]

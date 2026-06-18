@@ -5,7 +5,7 @@
 //------------------------------------------------------------------------------
 
 #nullable enable
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 static partial class ResourceDictionaryExtensions
 {
     private static partial void LoadThemeColors(ResourceDictionary resourceDictionary, Theme theme)

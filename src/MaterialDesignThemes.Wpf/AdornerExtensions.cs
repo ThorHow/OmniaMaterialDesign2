@@ -1,6 +1,6 @@
 using System.Windows.Documents;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 /// <summary>
 /// This is a simple utility to add and remove a single adorner to an element

@@ -1,6 +1,6 @@
 ﻿using System.Windows.Media;
 
-namespace MaterialDesignColors;
+namespace OMNIA_MaterialDesignColors;
 
 public interface ISwatch
 {

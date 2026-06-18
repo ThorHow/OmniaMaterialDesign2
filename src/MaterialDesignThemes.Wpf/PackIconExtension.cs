@@ -1,4 +1,4 @@
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 [MarkupExtensionReturnType(typeof(PackIcon))]
 public class PackIconExtension : MarkupExtension

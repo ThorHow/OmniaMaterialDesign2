@@ -1,9 +1,9 @@
 ﻿using System.Diagnostics;
 using System.Windows.Media;
-using MaterialDesignColors;
+using OMNIA_MaterialDesignColors;
 using Microsoft.Win32;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 public partial class Theme
 {

@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class PurpleSwatch : ISwatch
 {
 	public static Color Purple50 { get; } = (Color)ColorConverter.ConvertFromString("#F3E5F5");

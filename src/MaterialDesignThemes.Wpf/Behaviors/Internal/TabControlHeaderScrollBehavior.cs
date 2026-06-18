@@ -2,7 +2,7 @@ using System.ComponentModel;
 using System.Windows.Media.Animation;
 using Microsoft.Xaml.Behaviors;
 
-namespace MaterialDesignThemes.Wpf.Behaviors.Internal;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Behaviors.Internal;
 
 public class TabControlHeaderScrollBehavior : Behavior<ScrollViewer>
 {

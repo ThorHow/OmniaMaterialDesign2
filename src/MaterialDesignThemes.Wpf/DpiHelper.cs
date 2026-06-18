@@ -1,7 +1,7 @@
 ﻿using System.Reflection;
 using System.Windows.Media;
 
-namespace MaterialDesignThemes.Wpf;
+namespace OMNIA_MaterialDesignThemes2.Wpf;
 
 internal static class DpiHelper
 {

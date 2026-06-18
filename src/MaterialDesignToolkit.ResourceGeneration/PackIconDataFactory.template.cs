@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace MaterialDesignThemes.Wpf
+namespace OMNIA_MaterialDesignThemes2.Wpf
 {
     /// ******************************************
     /// This code is auto generated. Do not amend.

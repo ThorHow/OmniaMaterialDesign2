@@ -1,8 +1,8 @@
 ﻿using System.Diagnostics;
 using System.Windows.Media;
-using MaterialDesignColors.ColorManipulation;
+using OMNIA_MaterialDesignColors.ColorManipulation;
 
-namespace MaterialDesignColors;
+namespace OMNIA_MaterialDesignColors;
 
 [DebuggerDisplay($"Color: {{{nameof(Color)}}}; Foreground: {{{nameof(ForegroundColor)}}}")]
 public readonly struct ColorPair(Color color, Color? foregroundColor)

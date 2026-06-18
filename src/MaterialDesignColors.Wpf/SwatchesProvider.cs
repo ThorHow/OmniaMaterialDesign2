@@ -5,7 +5,7 @@ using System.Resources;
 using System.Text.RegularExpressions;
 using System.Windows.Media;
 
-namespace MaterialDesignColors;
+namespace OMNIA_MaterialDesignColors;
 
 /// <summary>
 /// Provides access to all colour swatches.  For information regarding Material Design colours see https://www.google.com/design/spec/style/color.html

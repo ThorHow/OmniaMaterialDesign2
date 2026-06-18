@@ -1,8 +1,8 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:converters="clr-namespace:MaterialDesignThemes.Wpf.Converters"
-                    xmlns:convertersInternal="clr-namespace:MaterialDesignThemes.Wpf.Converters.Internal"
-                    xmlns:wpf="clr-namespace:MaterialDesignThemes.Wpf">
+                    xmlns:converters="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters"
+                    xmlns:convertersInternal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters.Internal"
+                    xmlns:wpf="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf">
 
   <Duration x:Key="ExpandDuration">0:0:0.250</Duration>
   <Duration x:Key="CollapseDuration">0:0:0.200</Duration>

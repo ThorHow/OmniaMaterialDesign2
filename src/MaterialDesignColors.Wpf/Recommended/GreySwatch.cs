@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class GreySwatch : ISwatch
 {
 	public static Color Grey50 { get; } = (Color)ColorConverter.ConvertFromString("#FAFAFA");

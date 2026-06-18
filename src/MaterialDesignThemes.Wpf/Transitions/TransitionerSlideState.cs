@@ -1,4 +1,4 @@
-namespace MaterialDesignThemes.Wpf.Transitions;
+namespace OMNIA_MaterialDesignThemes2.Wpf.Transitions;
 
 public enum TransitionerSlideState
 {

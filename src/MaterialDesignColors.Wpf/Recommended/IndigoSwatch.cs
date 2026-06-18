@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class IndigoSwatch : ISwatch
 {
 	public static Color Indigo50 { get; } = (Color)ColorConverter.ConvertFromString("#E8EAF6");

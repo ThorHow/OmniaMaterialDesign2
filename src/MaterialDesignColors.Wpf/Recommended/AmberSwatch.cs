@@ -1,6 +1,6 @@
 using System.Windows.Media;
 
-namespace MaterialDesignColors.Recommended;
+namespace OMNIA_MaterialDesignColors.Recommended;
 public class AmberSwatch : ISwatch
 {
 	public static Color Amber50 { get; } = (Color)ColorConverter.ConvertFromString("#FFF8E1");
