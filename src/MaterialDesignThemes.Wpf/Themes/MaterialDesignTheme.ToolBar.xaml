@@ -8,9 +8,9 @@
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.ComboBox.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Menu.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.RadioButton.xaml" />
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Shadows.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Shadows.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TextBox.xaml" />
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Button.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Button.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.ToggleButton.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Font.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.ListBox.xaml" />

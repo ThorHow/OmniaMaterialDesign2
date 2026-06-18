@@ -4,7 +4,7 @@
   <!-- use this resource dictionary to set up the most common themes for standard controls -->
 
   <ResourceDictionary.MergedDictionaries>
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Button.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Button.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Badged.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Calendar.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.CheckBox.xaml" />
@@ -31,7 +31,7 @@
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.ScrollBar.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.ScrollViewer.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Separator.xaml" />
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Shadows.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Shadows.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Slider.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.StatusBar.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TabControl.xaml" />

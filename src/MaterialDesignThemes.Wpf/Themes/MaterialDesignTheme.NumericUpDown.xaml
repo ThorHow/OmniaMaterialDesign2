@@ -5,7 +5,7 @@
                     xmlns:internal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Internal"
                     xmlns:wpf="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf">
   <ResourceDictionary.MergedDictionaries>
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Button.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Button.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TextBox.xaml" />
   </ResourceDictionary.MergedDictionaries>
 

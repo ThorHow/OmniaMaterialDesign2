@@ -6,7 +6,7 @@
   <ResourceDictionary.MergedDictionaries>
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.CheckBox.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.DataGrid.ComboBox.xaml" />
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Shadows.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Shadows.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TextBox.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TextBlock.xaml" />
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Thumb.xaml" />

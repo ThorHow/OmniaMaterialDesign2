@@ -6,7 +6,7 @@
                     xmlns:wpf="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf">
 
   <ResourceDictionary.MergedDictionaries>
-    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.Shadows.xaml" />
+    <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/OMNIA_MaterialDesignTheme.Shadows.xaml" />
   </ResourceDictionary.MergedDictionaries>
 
   <Style x:Key="MaterialDesignRepeatButton" TargetType="{x:Type RepeatButton}">
