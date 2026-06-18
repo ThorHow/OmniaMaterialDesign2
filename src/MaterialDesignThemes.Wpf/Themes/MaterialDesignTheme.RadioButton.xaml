@@ -77,8 +77,8 @@
               <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
             <Viewbox x:Name="IconHost"
-                     Width="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioButtonAssist.RadioButtonSize)}"
-                     Height="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioButtonAssist.RadioButtonSize)}"
+                     Width="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioOMNIA_ButtonAssist.RadioButtonSize)}"
+                     Height="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioOMNIA_ButtonAssist.RadioButtonSize)}"
                      VerticalAlignment="{TemplateBinding VerticalContentAlignment}">
               <Canvas Width="24"
                       Height="24"
@@ -110,8 +110,8 @@
             <!-- halo shown when hovering -->
             <Ellipse x:Name="halo"
                      Grid.Column="0"
-                     Width="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioButtonAssist.RadioButtonSize), Converter={x:Static converters:MathConverter.MultiplyInstance}, ConverterParameter=1.6}"
-                     Height="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioButtonAssist.RadioButtonSize), Converter={x:Static converters:MathConverter.MultiplyInstance}, ConverterParameter=1.6}"
+                     Width="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioOMNIA_ButtonAssist.RadioButtonSize), Converter={x:Static converters:MathConverter.MultiplyInstance}, ConverterParameter=1.6}"
+                     Height="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioOMNIA_ButtonAssist.RadioButtonSize), Converter={x:Static converters:MathConverter.MultiplyInstance}, ConverterParameter=1.6}"
                      HorizontalAlignment="Center"
                      VerticalAlignment="Center"
                      Fill="{TemplateBinding Foreground}"
@@ -223,8 +223,8 @@
               <ColumnDefinition Width="Auto" />
               <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
-            <Viewbox Width="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioButtonAssist.RadioButtonSize)}"
-                     Height="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioButtonAssist.RadioButtonSize)}"
+            <Viewbox Width="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioOMNIA_ButtonAssist.RadioButtonSize)}"
+                     Height="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:RadioOMNIA_ButtonAssist.RadioButtonSize)}"
                      VerticalAlignment="{TemplateBinding VerticalContentAlignment}">
               <Canvas Width="24" Height="24">
                 <Path x:Name="Graphic"

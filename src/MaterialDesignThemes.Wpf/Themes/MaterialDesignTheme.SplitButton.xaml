@@ -22,9 +22,9 @@
     <Setter Property="TextBlock.FontSize" Value="14" />
     <Setter Property="TextBlock.FontWeight" Value="Medium" />
     <Setter Property="VerticalContentAlignment" Value="Center" />
-    <Setter Property="wpf:ButtonAssist.CornerRadius" Value="2" />
+    <Setter Property="wpf:OMNIA_ButtonAssist.CornerRadius" Value="2" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="White" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
     <Setter Property="SplitContentTemplate">
       <Setter.Value>
         <DataTemplate>
@@ -41,7 +41,7 @@
                 SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}"
                 UseLayoutRounding="{TemplateBinding UseLayoutRounding}"
                 Width="{TemplateBinding Width}"
-                Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+                Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
             <Grid.ColumnDefinitions>
               <ColumnDefinition Width="*" />
               <ColumnDefinition Width="Auto" />
@@ -68,14 +68,14 @@
                     Style="{TemplateBinding ButtonStyle}"
                     VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
                     Padding="{TemplateBinding Padding}"
-                    wpf:ElevationAssist.Elevation="Dp0"
-                    wpf:ButtonAssist.CornerRadius="{TemplateBinding wpf:ButtonAssist.CornerRadius, Converter={StaticResource LeftButtonCornerRadiusConverter}}"/>
+                    wpf:OMNIA_ElevationAssist.Elevation="Dp0"
+                    wpf:OMNIA_ButtonAssist.CornerRadius="{TemplateBinding wpf:OMNIA_ButtonAssist.CornerRadius, Converter={StaticResource LeftButtonCornerRadiusConverter}}"/>
 
             <wpf:PopupBox x:Name="PART_PopupBox"
                           Grid.Column="1"
                           wpf:RippleAssist.IsDisabled="True"
                           Height="{TemplateBinding Height}"
-                          wpf:ButtonAssist.CornerRadius="{TemplateBinding wpf:ButtonAssist.CornerRadius, Converter={StaticResource RightButtonCornerRadiusConverter}}"
+                          wpf:OMNIA_ButtonAssist.CornerRadius="{TemplateBinding wpf:OMNIA_ButtonAssist.CornerRadius, Converter={StaticResource RightButtonCornerRadiusConverter}}"
                           Padding="0"
                           Margin="0"
                           PopupUniformCornerRadius="{TemplateBinding PopupUniformCornerRadius}"
@@ -91,8 +91,8 @@
                         Padding="{TemplateBinding Padding}"
                         Style="{TemplateBinding ButtonStyle}"
                         VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
-                        wpf:ElevationAssist.Elevation="Dp0"
-                        wpf:ButtonAssist.CornerRadius="{TemplateBinding wpf:ButtonAssist.CornerRadius, Converter={StaticResource RightButtonCornerRadiusConverter}}"
+                        wpf:OMNIA_ElevationAssist.Elevation="Dp0"
+                        wpf:OMNIA_ButtonAssist.CornerRadius="{TemplateBinding wpf:OMNIA_ButtonAssist.CornerRadius, Converter={StaticResource RightButtonCornerRadiusConverter}}"
                         wpf:RippleAssist.IsDisabled="False"
                         wpf:RippleAssist.IsCentered="False"
                         wpf:RippleAssist.ClipToBounds="True">
@@ -113,10 +113,10 @@
           </Grid>
           <ControlTemplate.Triggers>
             <Trigger Property="IsMouseOver" Value="true">
-              <Setter TargetName="OuterGrid" Property="wpf:ShadowAssist.Darken" Value="True" />
+              <Setter TargetName="OuterGrid" Property="wpf:OMNIA_ShadowAssist.Darken" Value="True" />
             </Trigger>
             <Trigger Property="IsKeyboardFocused" Value="true">
-              <Setter TargetName="OuterGrid" Property="wpf:ShadowAssist.Darken" Value="True" />
+              <Setter TargetName="OuterGrid" Property="wpf:OMNIA_ShadowAssist.Darken" Value="True" />
             </Trigger>
           </ControlTemplate.Triggers>
         </ControlTemplate>
@@ -127,8 +127,8 @@
   <!-- Raised Button Style variations -->
 
   <Style x:Key="MaterialDesignRaisedSplitButton" TargetType="{x:Type wpf:SplitButton}" BasedOn="{StaticResource MaterialDesignSplitButton}">
-    <Setter Property="ButtonStyle" Value="{StaticResource MaterialDesignRaisedButton}" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp2" />
+    <Setter Property="ButtonStyle" Value="{StaticResource OMNIA_MaterialDesignRaisedButton}" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp2" />
   </Style>
 
   <Style x:Key="MaterialDesignRaisedLightSplitButton" TargetType="{x:Type wpf:SplitButton}" BasedOn="{StaticResource MaterialDesignRaisedSplitButton}">

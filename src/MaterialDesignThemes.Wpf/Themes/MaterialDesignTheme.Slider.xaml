@@ -88,10 +88,10 @@
           <ScaleTransform ScaleX="0" ScaleY="0" />
         </Ellipse.RenderTransform>
       </Ellipse>
-      <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
+      <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
         <Ellipse x:Name="grip"
                  Margin="-1,0"
-                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
+                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
                  Fill="{TemplateBinding Foreground}" />
       </AdornerDecorator>
     </Grid>
@@ -277,8 +277,8 @@
               <TranslateTransform X="{Binding Data.ActualWidth, Source={StaticResource labelProxy}, Converter={x:Static convertersInternal:SliderValueLabelPositionConverter.Instance}, ConverterParameter={x:Static Orientation.Horizontal}}" Y="-40" />
             </TransformGroup>
           </Grid.RenderTransform>
-          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
-            <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
+            <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
               <Rectangle Margin="0,0,0,5"
                          Fill="{DynamicResource MaterialDesign.Brush.ToolTip.Background}"
                          RadiusX="2"
@@ -308,10 +308,10 @@
           </TextBlock>
         </Grid>
       </Canvas>
-      <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
+      <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
         <Ellipse x:Name="grip"
                  Margin="-1,0"
-                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
+                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
                  Fill="{TemplateBinding Foreground}" />
       </AdornerDecorator>
     </Grid>
@@ -492,8 +492,8 @@
               <TranslateTransform X="{Binding Data.ActualWidth, Source={StaticResource labelProxy}, Converter={x:Static convertersInternal:SliderValueLabelPositionConverter.Instance}, ConverterParameter={x:Static Orientation.Vertical}}" Y="-7" />
             </TransformGroup>
           </Grid.RenderTransform>
-          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
-            <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
+            <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
               <Rectangle Margin="0,0,5,0"
                          Fill="{DynamicResource MaterialDesign.Brush.ToolTip.Background}"
                          RadiusX="2"
@@ -523,10 +523,10 @@
           </TextBlock>
         </Grid>
       </Canvas>
-      <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
+      <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
         <Ellipse x:Name="grip"
                  Margin="0,-1"
-                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
+                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=RangeBase}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
                  Fill="{TemplateBinding Foreground}" />
       </AdornerDecorator>
     </Grid>
@@ -973,7 +973,7 @@
     <Setter Property="Stylus.IsPressAndHoldEnabled" Value="false" />
     <Setter Property="Template" Value="{StaticResource MaterialDesignSliderHorizontal}" />
     <Setter Property="UseLayoutRounding" Value="False" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp1" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp1" />
     <Style.Triggers>
       <Trigger Property="Orientation" Value="Vertical">
         <Setter Property="Template" Value="{StaticResource MaterialDesignSliderVertical}" />
@@ -995,7 +995,7 @@
     <Setter Property="Stylus.IsPressAndHoldEnabled" Value="false" />
     <Setter Property="Template" Value="{StaticResource MaterialDesignDiscreteSliderHorizontal}" />
     <Setter Property="UseLayoutRounding" Value="False" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp1" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp1" />
     <Setter Property="wpf:SliderAssist.FocusSliderOnClick" Value="True" />
     <Style.Triggers>
       <Trigger Property="IsEnabled" Value="False">
@@ -1018,7 +1018,7 @@
     <Setter Property="Stylus.IsPressAndHoldEnabled" Value="false" />
     <Setter Property="Template" Value="{StaticResource MaterialDesignDiscreteSliderVertical}" />
     <Setter Property="UseLayoutRounding" Value="False" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp1" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp1" />
     <Setter Property="wpf:SliderAssist.FocusSliderOnClick" Value="True" />
     <Style.Triggers>
       <Trigger Property="IsEnabled" Value="False">

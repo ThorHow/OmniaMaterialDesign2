@@ -16,7 +16,7 @@ public class ShadowOpacityMaskConverter : IMultiValueConverter
 
         static DropShadowEffect? GetDropShadow(object? value) => value switch
         {
-            Elevation elevation => ElevationAssist.GetDropShadow(elevation),
+            Elevation elevation => OMNIA_ElevationAssist.GetDropShadow(elevation),
             _ => null
         };
 

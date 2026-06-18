@@ -94,7 +94,7 @@
             <wpf:Card x:Name="PART_FrontContent"
                       HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
                       VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
-                      wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                      wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                       Background="{TemplateBinding Background}"
                       BorderBrush="{TemplateBinding BorderBrush}"
                       BorderThickness="{TemplateBinding BorderThickness}"
@@ -114,7 +114,7 @@
             <wpf:Card x:Name="PART_BackContent"
                       HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
                       VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
-                      wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                      wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                       Background="{TemplateBinding Background}"
                       BorderBrush="{TemplateBinding BorderBrush}"
                       BorderThickness="{TemplateBinding BorderThickness}"
@@ -134,7 +134,7 @@
         </ControlTemplate>
       </Setter.Value>
     </Setter>
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp1" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp1" />
   </Style>
 
 

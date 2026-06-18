@@ -528,13 +528,13 @@
               <MultiBinding Converter="{StaticResource ShadowOpacityMaskConverter}">
                 <Binding Path="ActualWidth" RelativeSource="{RelativeSource TemplatedParent}" />
                 <Binding Path="ActualHeight" RelativeSource="{RelativeSource TemplatedParent}" />
-                <Binding Path="(local:ElevationAssist.Elevation)" RelativeSource="{RelativeSource TemplatedParent}" />
+                <Binding Path="(local:OMNIA_ElevationAssist.Elevation)" RelativeSource="{RelativeSource TemplatedParent}" />
               </MultiBinding>
             </Grid.OpacityMask>
-            <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:ShadowAssist.CacheMode)}">
+            <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:OMNIA_ShadowAssist.CacheMode)}">
               <Border Background="{TemplateBinding Background}"
                       CornerRadius="{TemplateBinding CornerRadius}"
-                      Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                      Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
             </AdornerDecorator>
             <Border Background="{TemplateBinding Background}"
                     BorderBrush="{TemplateBinding BorderBrush}"
@@ -995,14 +995,14 @@
                   </Style>
                 </Grid.Style>
 
-                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:ShadowAssist.CacheMode)}">
+                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:OMNIA_ShadowAssist.CacheMode)}">
                   <Border x:Name="LeftDrawerShadow"
                           Background="{TemplateBinding LeftDrawerBackground}"
                           CornerRadius="{TemplateBinding LeftDrawerCornerRadius}"
                           Opacity="0">
                     <Border.Style>
                       <Style TargetType="Border">
-                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
                         <Style.Triggers>
                           <DataTrigger Binding="{Binding OpenMode, RelativeSource={RelativeSource TemplatedParent}}" Value="Standard">
                             <Setter Property="Effect" Value="{x:Null}" />
@@ -1037,14 +1037,14 @@
                     </Style.Triggers>
                   </Style>
                 </Grid.Style>
-                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:ShadowAssist.CacheMode)}">
+                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:OMNIA_ShadowAssist.CacheMode)}">
                   <Border x:Name="RightDrawerShadow"
                           Background="{TemplateBinding RightDrawerBackground}"
                           CornerRadius="{TemplateBinding RightDrawerCornerRadius}"
                           Opacity="0">
                     <Border.Style>
                       <Style TargetType="Border">
-                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
                         <Style.Triggers>
                           <DataTrigger Binding="{Binding OpenMode, RelativeSource={RelativeSource TemplatedParent}}" Value="Standard">
                             <Setter Property="Effect" Value="{x:Null}" />
@@ -1079,14 +1079,14 @@
                     </Style.Triggers>
                   </Style>
                 </Grid.Style>
-                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:ShadowAssist.CacheMode)}">
+                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:OMNIA_ShadowAssist.CacheMode)}">
                   <Border x:Name="TopDrawerShadow"
                           Background="{TemplateBinding TopDrawerBackground}"
                           CornerRadius="{TemplateBinding TopDrawerCornerRadius}"
                           Opacity="0">
                     <Border.Style>
                       <Style TargetType="Border">
-                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
                         <Style.Triggers>
                           <DataTrigger Binding="{Binding OpenMode, RelativeSource={RelativeSource TemplatedParent}}" Value="Standard">
                             <Setter Property="Effect" Value="{x:Null}" />
@@ -1121,14 +1121,14 @@
                     </Style.Triggers>
                   </Style>
                 </Grid.Style>
-                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:ShadowAssist.CacheMode)}">
+                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(local:OMNIA_ShadowAssist.CacheMode)}">
                   <Border x:Name="BottomDrawerShadow"
                           Background="{TemplateBinding BottomDrawerBackground}"
                           CornerRadius="{TemplateBinding BottomDrawerCornerRadius}"
                           Opacity="0">
                     <Border.Style>
                       <Style TargetType="Border">
-                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                        <Setter Property="Effect" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(local:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
                         <Style.Triggers>
                           <DataTrigger Binding="{Binding OpenMode, RelativeSource={RelativeSource TemplatedParent}}" Value="Standard">
                             <Setter Property="Effect" Value="{x:Null}" />
@@ -1150,7 +1150,7 @@
       </Setter.Value>
     </Setter>
     <Setter Property="TopDrawerBackground" Value="{DynamicResource MaterialDesign.Brush.Background}" />
-    <Setter Property="local:ElevationAssist.Elevation" Value="Dp8" />
+    <Setter Property="local:OMNIA_ElevationAssist.Elevation" Value="Dp8" />
   </Style>
 
   <Style TargetType="{x:Type local:PackIcon}">

@@ -157,7 +157,7 @@
              PlacementTarget="{Binding RelativeSource={RelativeSource AncestorType=DataGridCell}}"
              PopupAnimation="{DynamicResource {x:Static SystemParameters.ComboBoxPopupAnimationKey}}">
         <Grid MaxHeight="{TemplateBinding MaxDropDownHeight}" UseLayoutRounding="True">
-          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
+          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
             <Border x:Name="shadow"
                     Background="{DynamicResource MaterialDesign.Brush.Background}"
                     BorderThickness="1"
@@ -283,7 +283,7 @@
              PlacementTarget="{Binding RelativeSource={RelativeSource AncestorType=DataGridCell}}"
              PopupAnimation="{DynamicResource {x:Static SystemParameters.ComboBoxPopupAnimationKey}}">
         <Grid MaxHeight="{TemplateBinding MaxDropDownHeight}" UseLayoutRounding="True">
-          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
+          <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
             <Border x:Name="shadow"
                     Background="{DynamicResource MaterialDesign.Brush.Background}"
                     BorderThickness="1"

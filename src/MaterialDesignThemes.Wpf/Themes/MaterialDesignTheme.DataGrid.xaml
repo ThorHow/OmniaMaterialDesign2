@@ -115,7 +115,7 @@
                          PopupAnimation="Fade"
                          VerticalOffset="-6">
               <Grid>
-                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
+                <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
                   <Border Margin="5,5,5,5"
                           Background="{DynamicResource MaterialDesign.Brush.Background}"
                           BorderThickness="1"

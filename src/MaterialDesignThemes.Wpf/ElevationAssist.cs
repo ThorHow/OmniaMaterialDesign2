@@ -49,13 +49,13 @@ internal static class ElevationInfo
     public static DropShadowEffect? GetDropShadow(Elevation elevation) => ShadowsDictionary[elevation];
 }
 
-public static class ElevationAssist
+public static class OMNIA_ElevationAssist
 {
 
     public static readonly DependencyProperty ElevationProperty = DependencyProperty.RegisterAttached(
         "Elevation",
         typeof(Elevation),
-        typeof(ElevationAssist),
+        typeof(OMNIA_ElevationAssist),
         new FrameworkPropertyMetadata(default(Elevation), FrameworkPropertyMetadataOptions.AffectsRender));
 
     public static void SetElevation(DependencyObject element, Elevation value) => element.SetValue(ElevationProperty, value);

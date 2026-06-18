@@ -185,7 +185,7 @@
                   BorderThickness="{TemplateBinding BorderThickness}"
                   SnapsToDevicePixels="true">
             <wpf:Card HorizontalAlignment="{TemplateBinding HorizontalAlignment}"
-                      wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                      wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                       Background="{TemplateBinding Background}">
               <ItemsPresenter SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
             </wpf:Card>
@@ -203,7 +203,7 @@
       </Setter.Value>
     </Setter>
     <Setter Property="VerticalContentAlignment" Value="Center" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp1" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp1" />
     <Setter Property="wpf:ListBoxAssist.IsToggle" Value="True" />
   </Style>
 
@@ -225,7 +225,7 @@
   <Style x:Key="MaterialDesignToolToggleFlatListBox"
          TargetType="{x:Type ListBox}"
          BasedOn="{StaticResource MaterialDesignToolToggleListBox}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <!--#endregion-->

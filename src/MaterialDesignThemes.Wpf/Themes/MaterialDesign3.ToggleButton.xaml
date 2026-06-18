@@ -51,7 +51,7 @@
     <Setter Property="Template">
       <Setter.Value>
         <ControlTemplate TargetType="{x:Type ToggleButton}">
-          <Grid Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+          <Grid Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
             <VisualStateManager.VisualStateGroups>
               <VisualStateGroup x:Name="CommonStates">
                 <VisualState x:Name="Normal" />
@@ -165,8 +165,8 @@
                   RenderTransformOrigin=".5,.5">
               <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
                                 VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
-                                Content="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.OnContent)}"
-                                ContentTemplate="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.OnContentTemplate)}"
+                                Content="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.OnContent)}"
+                                ContentTemplate="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.OnContentTemplate)}"
                                 FlowDirection="LeftToRight" />
               <Grid.Clip>
                 <EllipseGeometry RadiusX="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=Width, Converter={x:Static converters:MathConverter.DivideInstance}, ConverterParameter=2.0}" RadiusY="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=Height, Converter={x:Static converters:MathConverter.DivideInstance}, ConverterParameter=2.0}">
@@ -194,8 +194,8 @@
     </Setter>
     <Setter Property="VerticalContentAlignment" Value="Center" />
     <Setter Property="Width" Value="32" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
-    <Setter Property="wpf:ToggleButtonAssist.OnContent" Value="{StaticResource CheckMarkIcon}" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:ToggleOMNIA_ButtonAssist.OnContent" Value="{StaticResource CheckMarkIcon}" />
   </Style>
 
   <Style x:Key="MaterialDesignActionLightToggleButton"
@@ -534,7 +534,7 @@
               </VisualStateGroup>
             </VisualStateManager.VisualStateGroups>
             <Rectangle x:Name="Track"
-                       Fill="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.SwitchTrackOffBackground)}"
+                       Fill="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.SwitchTrackOffBackground)}"
                        RadiusX="16"
                        RadiusY="16"
                        Stroke="{TemplateBinding BorderBrush}"
@@ -582,9 +582,9 @@
           </Grid>
           <ControlTemplate.Triggers>
             <Trigger Property="IsChecked" Value="True">
-              <Setter Property="BorderBrush" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.SwitchTrackOnBackground)}" />
+              <Setter Property="BorderBrush" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.SwitchTrackOnBackground)}" />
               <Setter TargetName="Thumb" Property="Fill" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=Background}" />
-              <Setter TargetName="Track" Property="Fill" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.SwitchTrackOnBackground)}" />
+              <Setter TargetName="Track" Property="Fill" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.SwitchTrackOnBackground)}" />
             </Trigger>
             <Trigger Property="IsChecked" Value="False">
               <Setter Property="Foreground" Value="{DynamicResource MaterialDesign.Brush.Background}" />
@@ -606,10 +606,10 @@
             <MultiTrigger>
               <MultiTrigger.Conditions>
                 <Condition Property="IsChecked" Value="True" />
-                <Condition Property="wpf:ToggleButtonAssist.HasOnContent" Value="True" />
+                <Condition Property="wpf:ToggleOMNIA_ButtonAssist.HasOnContent" Value="True" />
               </MultiTrigger.Conditions>
-              <Setter TargetName="ContentPresenter" Property="Content" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.OnContent)}" />
-              <Setter TargetName="ContentPresenter" Property="ContentTemplate" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleButtonAssist.OnContentTemplate)}" />
+              <Setter TargetName="ContentPresenter" Property="Content" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.OnContent)}" />
+              <Setter TargetName="ContentPresenter" Property="ContentTemplate" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ToggleOMNIA_ButtonAssist.OnContentTemplate)}" />
             </MultiTrigger>
             <Trigger Property="IsEnabled" Value="False">
               <Setter TargetName="ContentPresenter" Property="Opacity" Value="0.38" />
@@ -623,9 +623,9 @@
     </Setter>
     <Setter Property="Validation.ErrorTemplate" Value="{StaticResource MaterialDesignValidationErrorTemplate}" />
     <Setter Property="Width" Value="52" />
-    <Setter Property="wpf:ToggleButtonAssist.OnContent" Value="{StaticResource SwitchCheckMarkIcon}" />
-    <Setter Property="wpf:ToggleButtonAssist.SwitchTrackOffBackground" Value="{DynamicResource MaterialDesign.Brush.ToggleButton.Switch.TrackOffBackground}" />
-    <Setter Property="wpf:ToggleButtonAssist.SwitchTrackOnBackground" Value="{DynamicResource MaterialDesign.Brush.Primary}" />
+    <Setter Property="wpf:ToggleOMNIA_ButtonAssist.OnContent" Value="{StaticResource SwitchCheckMarkIcon}" />
+    <Setter Property="wpf:ToggleOMNIA_ButtonAssist.SwitchTrackOffBackground" Value="{DynamicResource MaterialDesign.Brush.ToggleButton.Switch.TrackOffBackground}" />
+    <Setter Property="wpf:ToggleOMNIA_ButtonAssist.SwitchTrackOnBackground" Value="{DynamicResource MaterialDesign.Brush.Primary}" />
   </Style>
 
   <Style x:Key="MaterialDesignSwitchLightToggleButton"

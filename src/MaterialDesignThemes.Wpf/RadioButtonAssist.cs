@@ -1,6 +1,6 @@
 ﻿namespace OMNIA_MaterialDesignThemes2.Wpf
 {
-    public class RadioButtonAssist
+    public class RadioOMNIA_ButtonAssist
     {
         private const double DefaultRadioButtonSize = 18.0;
 
@@ -9,7 +9,7 @@
             DependencyProperty.RegisterAttached(
                 "RadioButtonSize",
                 typeof(double),
-                typeof(RadioButtonAssist),
+                typeof(RadioOMNIA_ButtonAssist),
                 new PropertyMetadata(DefaultRadioButtonSize)
             );
 

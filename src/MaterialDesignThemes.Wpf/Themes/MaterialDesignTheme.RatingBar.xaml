@@ -93,8 +93,8 @@
                             </TranslateTransform>
                           </TransformGroup>
                         </Grid.RenderTransform>
-                        <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
-                          <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:RatingBar}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+                        <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
+                          <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:RatingBar}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
                             <Rectangle Margin="0,0,0,5"
                                        Fill="{DynamicResource MaterialDesign.Brush.ToolTip.Background}"
                                        RadiusX="2"
@@ -146,8 +146,8 @@
                             </TranslateTransform>
                           </TransformGroup>
                         </Grid.RenderTransform>
-                        <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
-                          <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:RatingBar}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+                        <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:OMNIA_ShadowAssist.CacheMode)}">
+                          <Grid Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:RatingBar}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
                             <Rectangle Margin="0,0,5,0"
                                        Fill="{DynamicResource MaterialDesign.Brush.ToolTip.Background}"
                                        RadiusX="2"
@@ -269,7 +269,7 @@
         </DataTemplate>
       </Setter.Value>
     </Setter>
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp2" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp2" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="{DynamicResource MaterialDesign.Brush.Button.Ripple}" />
     <Style.Triggers>
       <Trigger Property="IsEnabled" Value="False">

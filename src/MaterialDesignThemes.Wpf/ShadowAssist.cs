@@ -4,11 +4,11 @@ using System.Windows.Media.Effects;
 
 namespace OMNIA_MaterialDesignThemes2.Wpf;
 
-public static class ShadowAssist
+public static class OMNIA_ShadowAssist
 {
     #region AttachedProperty : LocalInfoPropertyKey
     private static readonly DependencyPropertyKey LocalInfoPropertyKey = DependencyProperty.RegisterAttachedReadOnly(
-        "LocalInfo", typeof(ShadowLocalInfo), typeof(ShadowAssist), new PropertyMetadata(default(ShadowLocalInfo)));
+        "LocalInfo", typeof(ShadowLocalInfo), typeof(OMNIA_ShadowAssist), new PropertyMetadata(default(ShadowLocalInfo)));
 
     private static void SetLocalInfo(DependencyObject element, ShadowLocalInfo? value)
         => element.SetValue(LocalInfoPropertyKey, value);
@@ -26,7 +26,7 @@ public static class ShadowAssist
 
     #region AttachedProperty : DarkenProperty
     public static readonly DependencyProperty DarkenProperty = DependencyProperty.RegisterAttached(
-        "Darken", typeof(bool), typeof(ShadowAssist), new FrameworkPropertyMetadata(default(bool), FrameworkPropertyMetadataOptions.AffectsRender, DarkenPropertyChangedCallback));
+        "Darken", typeof(bool), typeof(OMNIA_ShadowAssist), new FrameworkPropertyMetadata(default(bool), FrameworkPropertyMetadataOptions.AffectsRender, DarkenPropertyChangedCallback));
 
     private static void DarkenPropertyChangedCallback(DependencyObject dependencyObject, DependencyPropertyChangedEventArgs dependencyPropertyChangedEventArgs)
     {
@@ -79,7 +79,7 @@ public static class ShadowAssist
 
     #region AttachedProperty : CacheModeProperty
     public static readonly DependencyProperty CacheModeProperty = DependencyProperty.RegisterAttached(
-        "CacheMode", typeof(CacheMode), typeof(ShadowAssist), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.Inherits));
+        "CacheMode", typeof(CacheMode), typeof(OMNIA_ShadowAssist), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.Inherits));
 
     public static void SetCacheMode(DependencyObject element, CacheMode value)
     {
@@ -97,7 +97,7 @@ public static class ShadowAssist
        DependencyProperty.RegisterAttached(
            name: "ShadowAnimationDuration",
            propertyType: typeof(TimeSpan),
-           ownerType: typeof(ShadowAssist),
+           ownerType: typeof(OMNIA_ShadowAssist),
            defaultMetadata: new FrameworkPropertyMetadata(
                defaultValue: new TimeSpan(0, 0, 0, 0, 180),
                flags: FrameworkPropertyMetadataOptions.Inherits)

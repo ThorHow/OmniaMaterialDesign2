@@ -2,11 +2,11 @@
 
 namespace OMNIA_MaterialDesignThemes2.Wpf;
 
-public static class ToggleButtonAssist
+public static class ToggleOMNIA_ButtonAssist
 {
     private static readonly DependencyPropertyKey HasOnContentPropertyKey =
         DependencyProperty.RegisterAttachedReadOnly(
-            "HasOnContent", typeof(bool), typeof(ToggleButtonAssist),
+            "HasOnContent", typeof(bool), typeof(ToggleOMNIA_ButtonAssist),
             new PropertyMetadata(false));
 
     public static readonly DependencyProperty HasOnContentProperty = HasOnContentPropertyKey.DependencyProperty;
@@ -26,7 +26,7 @@ public static class ToggleButtonAssist
     /// Allows on (IsChecked) content to be provided on supporting <see cref="ToggleButton"/> styles.
     /// </summary>
     public static readonly DependencyProperty OnContentProperty = DependencyProperty.RegisterAttached(
-        "OnContent", typeof(object), typeof(ToggleButtonAssist), new PropertyMetadata(default(object), OnContentPropertyChangedCallback));
+        "OnContent", typeof(object), typeof(ToggleOMNIA_ButtonAssist), new PropertyMetadata(default(object), OnContentPropertyChangedCallback));
 
     private static void OnContentPropertyChangedCallback(DependencyObject dependencyObject, DependencyPropertyChangedEventArgs dependencyPropertyChangedEventArgs)
         => SetHasOnContent(dependencyObject, dependencyPropertyChangedEventArgs.NewValue != null);
@@ -49,7 +49,7 @@ public static class ToggleButtonAssist
     /// Allows an on (IsChecked) template to be provided on supporting <see cref="ToggleButton"/> styles.
     /// </summary>
     public static readonly DependencyProperty OnContentTemplateProperty = DependencyProperty.RegisterAttached(
-        "OnContentTemplate", typeof(DataTemplate), typeof(ToggleButtonAssist), new PropertyMetadata(default(DataTemplate)));
+        "OnContentTemplate", typeof(DataTemplate), typeof(ToggleOMNIA_ButtonAssist), new PropertyMetadata(default(DataTemplate)));
 
     /// <summary>
     /// Allows an on (IsChecked) template to be provided on supporting <see cref="ToggleButton"/> styles.
@@ -65,7 +65,7 @@ public static class ToggleButtonAssist
 
     public static readonly DependencyProperty SwitchTrackOnBackgroundProperty =
         DependencyProperty.RegisterAttached(
-            "SwitchTrackOnBackground", typeof(SolidColorBrush), typeof(ToggleButtonAssist));
+            "SwitchTrackOnBackground", typeof(SolidColorBrush), typeof(ToggleOMNIA_ButtonAssist));
 
     public static void SetSwitchTrackOnBackground(DependencyObject element, SolidColorBrush value)
         => element.SetValue(SwitchTrackOnBackgroundProperty, value);
@@ -75,7 +75,7 @@ public static class ToggleButtonAssist
 
     public static readonly DependencyProperty SwitchTrackOffBackgroundProperty =
         DependencyProperty.RegisterAttached(
-            "SwitchTrackOffBackground", typeof(SolidColorBrush), typeof(ToggleButtonAssist));
+            "SwitchTrackOffBackground", typeof(SolidColorBrush), typeof(ToggleOMNIA_ButtonAssist));
 
     public static void SetSwitchTrackOffBackground(DependencyObject element, SolidColorBrush value)
         => element.SetValue(SwitchTrackOffBackgroundProperty, value);

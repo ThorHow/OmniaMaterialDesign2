@@ -14,7 +14,7 @@
                               FontWeight="Regular"
                               Padding="0 8 0 8"
                               RenderOptions.ClearTypeHint="Enabled"
-                              wpf:ShadowAssist.ShadowDepth="Depth3"
+                              wpf:OMNIA_ShadowAssist.ShadowDepth="Depth3"
                               Margin="8">
                         <Grid Margin="16 8 16 8">
                             <Grid.ColumnDefinitions>
