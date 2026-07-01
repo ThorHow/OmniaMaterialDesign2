@@ -39,13 +39,9 @@
     <File Path="src/web/scripts/PaletteBuilder.js" />
   </Folder>
   <Project Path="src/MaterialDesignColors.Wpf/MaterialDesignColors.Wpf.csproj">
-    <Build Solution="Release|ARM" Project="false" />
-    <Build Solution="Release|x64" Project="false" />
-    <Build Solution="Release|x86" Project="false" />
+    <Build Solution="Release|*" Project="false" />
   </Project>
   <Project Path="src/MaterialDesignThemes.Wpf/MaterialDesignThemes.Wpf.csproj">
-    <Build Solution="Release|ARM" Project="false" />
-    <Build Solution="Release|x64" Project="false" />
-    <Build Solution="Release|x86" Project="false" />
+    <Build Solution="Release|*" Project="false" />
   </Project>
 </Solution>
