@@ -49,8 +49,8 @@
                         Background="{TemplateBinding Background}"
                         BorderBrush="{TemplateBinding BorderBrush}"
                         BorderThickness="{TemplateBinding BorderThickness}"
-                        CornerRadius="{Binding Path=(wpf:ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}"
-                        Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                        CornerRadius="{Binding Path=(wpf:OMNIA_ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}"
+                        Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
                 <ProgressBar x:Name="ProgressBar"
                              Width="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ButtonBase}}, Path=ActualWidth, FallbackValue={x:Static system:Double.NaN}}"
                              Height="{TemplateBinding Height}"
@@ -112,12 +112,12 @@
     <Setter Property="TextBlock.FontSize" Value="14" />
     <Setter Property="TextBlock.FontWeight" Value="Medium" />
     <Setter Property="VerticalContentAlignment" Value="Center" />
-    <Setter Property="wpf:ButtonAssist.CornerRadius" Value="2" />
+    <Setter Property="wpf:OMNIA_ButtonAssist.CornerRadius" Value="2" />
     <Setter Property="wpf:ButtonProgressAssist.IndicatorBackground" Value="{DynamicResource MaterialDesign.Brush.Primary}" />
     <Setter Property="wpf:ButtonProgressAssist.IndicatorForeground" Value="{DynamicResource MaterialDesign.Brush.Primary.Foreground}" />
     <Setter Property="wpf:ButtonProgressAssist.IsIndicatorVisible" Value="False" />
     <Setter Property="wpf:ButtonProgressAssist.Opacity" Value=".4" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp2" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp2" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="White" />
   </Style>
 
@@ -181,7 +181,7 @@
                     Background="{TemplateBinding Background}"
                     BorderBrush="{TemplateBinding BorderBrush}"
                     BorderThickness="{TemplateBinding BorderThickness}"
-                    CornerRadius="{Binding Path=(wpf:ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}" />
+                    CornerRadius="{Binding Path=(wpf:OMNIA_ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}" />
             <ProgressBar x:Name="ProgressBar"
                          Width="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ButtonBase}}, Path=ActualWidth, FallbackValue={x:Static system:Double.NaN}}"
                          Height="{TemplateBinding Height}"
@@ -239,7 +239,7 @@
     <Setter Property="TextBlock.FontSize" Value="14" />
     <Setter Property="TextBlock.FontWeight" Value="Medium" />
     <Setter Property="VerticalContentAlignment" Value="Center" />
-    <Setter Property="wpf:ButtonAssist.CornerRadius" Value="2" />
+    <Setter Property="wpf:OMNIA_ButtonAssist.CornerRadius" Value="2" />
     <Setter Property="wpf:ButtonProgressAssist.IndicatorBackground" Value="Transparent" />
     <Setter Property="wpf:ButtonProgressAssist.IndicatorForeground" Value="{DynamicResource MaterialDesign.Brush.Primary}" />
     <Setter Property="wpf:ButtonProgressAssist.IsIndicatorVisible" Value="False" />
@@ -287,7 +287,7 @@
   <Style x:Key="MaterialDesignFlatLightBgButton"
          TargetType="{x:Type ButtonBase}"
          BasedOn="{StaticResource MaterialDesignRaisedLightButton}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <!--#endregion-->
@@ -296,31 +296,31 @@
   <Style x:Key="MaterialDesignFlatMidBgButton"
          TargetType="{x:Type ButtonBase}"
          BasedOn="{StaticResource MaterialDesignRaisedButton}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <Style x:Key="MaterialDesignFlatDarkBgButton"
          TargetType="{x:Type ButtonBase}"
          BasedOn="{StaticResource MaterialDesignRaisedDarkButton}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <Style x:Key="MaterialDesignFlatSecondaryLightBgButton"
          TargetType="{x:Type ButtonBase}"
          BasedOn="{StaticResource MaterialDesignRaisedSecondaryLightButton}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <Style x:Key="MaterialDesignFlatSecondaryMidBgButton"
          TargetType="{x:Type ButtonBase}"
          BasedOn="{StaticResource MaterialDesignRaisedSecondaryButton}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <Style x:Key="MaterialDesignFlatSecondaryDarkBgButton"
          TargetType="{x:Type ButtonBase}"
          BasedOn="{StaticResource MaterialDesignRaisedSecondaryDarkButton}">
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <!--#endregion-->
@@ -339,7 +339,7 @@
                     Background="{TemplateBinding Background}"
                     BorderBrush="{TemplateBinding BorderBrush}"
                     BorderThickness="{TemplateBinding BorderThickness}"
-                    CornerRadius="{Binding Path=(wpf:ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}" />
+                    CornerRadius="{Binding Path=(wpf:OMNIA_ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}" />
             <ProgressBar x:Name="ProgressBar"
                          Width="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ButtonBase}}, Path=ActualWidth, FallbackValue={x:Static system:Double.NaN}}"
                          Height="{TemplateBinding Height}"
@@ -394,7 +394,7 @@
         </ControlTemplate>
       </Setter.Value>
     </Setter>
-    <Setter Property="wpf:ButtonAssist.CornerRadius" Value="2" />
+    <Setter Property="wpf:OMNIA_ButtonAssist.CornerRadius" Value="2" />
   </Style>
 
   <Style x:Key="MaterialDesignOutlinedLightButton"
@@ -496,7 +496,7 @@
           <Grid>
             <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
               <Ellipse x:Name="border"
-                       Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
+                       Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
                        Fill="{TemplateBinding Background}"
                        Stroke="{TemplateBinding BorderBrush}"
                        StrokeThickness="{TemplateBinding BorderThickness}" />
@@ -597,7 +597,7 @@
     <Setter Property="wpf:ButtonProgressAssist.IndicatorBackground" Value="{DynamicResource MaterialDesign.Brush.TextBox.HoverBackground}" />
     <Setter Property="wpf:ButtonProgressAssist.IndicatorForeground" Value="{DynamicResource MaterialDesign.Brush.Secondary}" />
     <Setter Property="wpf:ButtonProgressAssist.Opacity" Value="1" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp6" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp6" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="White" />
   </Style>
 
@@ -784,12 +784,12 @@
               <Grid>
                 <Border x:Name="background"
                         Background="{TemplateBinding Background}"
-                        CornerRadius="{Binding Path=(wpf:ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}"
-                        Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
+                        CornerRadius="{Binding Path=(wpf:OMNIA_ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}"
+                        Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}" />
                 <Border x:Name="border"
                         BorderBrush="{TemplateBinding BorderBrush}"
                         BorderThickness="{TemplateBinding BorderThickness}"
-                        CornerRadius="{Binding Path=(wpf:ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}" />
+                        CornerRadius="{Binding Path=(wpf:OMNIA_ButtonAssist.CornerRadius), RelativeSource={RelativeSource TemplatedParent}}" />
               </Grid>
             </AdornerDecorator>
             <wpf:Ripple Padding="{TemplateBinding Padding}"
@@ -825,7 +825,7 @@
     <Setter Property="TextBlock.FontSize" Value="14" />
     <Setter Property="TextBlock.FontWeight" Value="Medium" />
     <Setter Property="VerticalContentAlignment" Value="Center" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp2" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp2" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="{DynamicResource MaterialDesign.Brush.Primary}" />
   </Style>
 

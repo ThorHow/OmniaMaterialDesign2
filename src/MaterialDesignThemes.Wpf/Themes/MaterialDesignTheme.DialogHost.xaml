@@ -164,7 +164,7 @@
                 </Border>
                 <wpf:Card x:Name="PART_PopupContentElement"
                           Margin="{TemplateBinding DialogMargin}"
-                          wpf:ElevationAssist.Elevation="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation)}"
+                          wpf:OMNIA_ElevationAssist.Elevation="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation)}"
                           Content="{TemplateBinding DialogContent}"
                           ContentStringFormat="{TemplateBinding DialogContentStringFormat}"
                           ContentTemplate="{TemplateBinding DialogContentTemplate}"
@@ -252,7 +252,7 @@
         </ControlTemplate>
       </Setter.Value>
     </Setter>
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp24" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp24" />
   </Style>
 
   <Style x:Key="MaterialDesignEmbeddedDialogHost" TargetType="{x:Type wpf:DialogHost}">
@@ -443,7 +443,7 @@
                   wpf:ThemeAssist.Theme="{TemplateBinding DialogTheme}">
               <wpf:Card x:Name="PART_PopupContentElement"
                         Margin="{TemplateBinding DialogMargin}"
-                        wpf:ElevationAssist.Elevation="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation)}"
+                        wpf:OMNIA_ElevationAssist.Elevation="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation)}"
                         Content="{TemplateBinding DialogContent}"
                         ContentStringFormat="{TemplateBinding DialogContentStringFormat}"
                         ContentTemplate="{TemplateBinding DialogContentTemplate}"
@@ -485,7 +485,7 @@
       </Setter.Value>
     </Setter>
     <Setter Property="VerticalContentAlignment" Value="Center" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp24" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp24" />
     <Style.Triggers>
       <Trigger Property="Placement" Value="Center">
         <Setter Property="HorizontalContentAlignment" Value="Center" />

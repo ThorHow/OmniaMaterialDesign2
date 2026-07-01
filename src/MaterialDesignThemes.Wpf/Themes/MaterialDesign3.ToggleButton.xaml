@@ -51,7 +51,7 @@
     <Setter Property="Template">
       <Setter.Value>
         <ControlTemplate TargetType="{x:Type ToggleButton}">
-          <Grid Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
+          <Grid Effect="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}">
             <VisualStateManager.VisualStateGroups>
               <VisualStateGroup x:Name="CommonStates">
                 <VisualState x:Name="Normal" />
@@ -194,7 +194,7 @@
     </Setter>
     <Setter Property="VerticalContentAlignment" Value="Center" />
     <Setter Property="Width" Value="32" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
     <Setter Property="wpf:ToggleButtonAssist.OnContent" Value="{StaticResource CheckMarkIcon}" />
   </Style>
 

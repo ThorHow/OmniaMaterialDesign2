@@ -219,7 +219,7 @@
             <wpf:Plane3D x:Name="PART_Plane3D"
                          RotationY="0"
                          ZFactor="2.055">
-              <wpf:Card wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+              <wpf:Card wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                         Style="{TemplateBinding wpf:FlipperAssist.CardStyle}"
                         UniformCornerRadius="{TemplateBinding wpf:FlipperAssist.UniformCornerRadius}">
                 <Grid>
@@ -245,6 +245,6 @@
         </ControlTemplate>
       </Setter.Value>
     </Setter>
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp1" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp1" />
   </Style>
 </ResourceDictionary>

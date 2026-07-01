@@ -18,7 +18,7 @@ public class ShadowConverter : IValueConverter
     public object ConvertBack(object? value, Type targetType, object? parameter, CultureInfo culture)
         => throw new NotImplementedException();
 
-    public static DropShadowEffect? Convert(Elevation elevation) => ElevationAssist.GetDropShadow(elevation);
+    public static DropShadowEffect? Convert(Elevation elevation) => OMNIA_ElevationAssist.GetDropShadow(elevation);
 
     private static DropShadowEffect? Clone(DropShadowEffect? dropShadowEffect)
     {

@@ -357,7 +357,7 @@
 
           <Grid x:Name="PART_Root">
             <wpf:Card Padding="0,-1,0,0"
-                      wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                      wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                       Background="{TemplateBinding Background}"
                       ClipContent="True"
                       UniformCornerRadius="2">
@@ -749,7 +749,7 @@
                         wpf:CalendarAssist.HeaderForeground="{TemplateBinding wpf:CalendarAssist.HeaderForeground}"
                         wpf:CalendarAssist.IsHeaderVisible="{TemplateBinding wpf:CalendarAssist.IsHeaderVisible}"
                         wpf:CalendarAssist.Orientation="{TemplateBinding wpf:CalendarAssist.Orientation}"
-                        wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                        wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                         Background="{TemplateBinding Background}"
                         BorderBrush="{TemplateBinding BorderBrush}"
                         BorderThickness="{TemplateBinding BorderThickness}"
@@ -761,7 +761,7 @@
     <Setter Property="wpf:CalendarAssist.HeaderBackground" Value="{DynamicResource MaterialDesign.Brush.Primary}" />
     <Setter Property="wpf:CalendarAssist.HeaderForeground" Value="{DynamicResource MaterialDesign.Brush.Primary.Foreground}" />
     <Setter Property="wpf:CalendarAssist.Orientation" Value="Vertical" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
   </Style>
 
   <Style x:Key="MaterialDesignCalendarPortrait"

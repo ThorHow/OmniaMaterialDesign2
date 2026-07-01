@@ -39,7 +39,7 @@
       <wpf:ColorZone x:Name="PART_HeaderZone"
                            VerticalAlignment="Stretch"
                            Panel.ZIndex="1"
-                           wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                           wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                            Background="{TemplateBinding wpf:ColorZoneAssist.Background}"
                            DockPanel.Dock="Top"
                            Focusable="False">
@@ -279,7 +279,7 @@
       <wpf:ColorZone x:Name="PART_HeaderZone"
                            VerticalAlignment="Stretch"
                            Panel.ZIndex="1"
-                           wpf:ElevationAssist.Elevation="{TemplateBinding wpf:ElevationAssist.Elevation}"
+                           wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding wpf:OMNIA_ElevationAssist.Elevation}"
                            Background="{TemplateBinding wpf:ColorZoneAssist.Background}"
                            DockPanel.Dock="Top"
                            Focusable="False">
@@ -335,7 +335,7 @@
     <Setter Property="Template" Value="{StaticResource ScrollingTabControlTemplate}" />
     <Setter Property="VerticalContentAlignment" Value="Stretch" />
     <Setter Property="wpf:ColorZoneAssist.Mode" Value="PrimaryMid" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp4" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp4" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="{DynamicResource MaterialDesign.Brush.Button.Ripple}" />
     <Setter Property="wpf:TabAssist.HasUniformTabWidth" Value="False" />
     <!-- MD spec says 52 DP, but that seems a little excessive in practice -->
@@ -359,7 +359,7 @@
          BasedOn="{StaticResource MaterialDesignTabControlBase}">
     <Setter Property="Background" Value="Transparent" />
     <Setter Property="wpf:ColorZoneAssist.Background" Value="Transparent" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
     <Setter Property="wpf:TabAssist.HasFilledTab" Value="False" />
   </Style>
 
@@ -803,7 +803,7 @@
                   DockPanel.Dock="Left"
                   SnapsToDevicePixels="True">
               <wpf:Card x:Name="shadowCard"
-                        wpf:ElevationAssist.Elevation="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation)}"
+                        wpf:OMNIA_ElevationAssist.Elevation="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation)}"
                         Background="{TemplateBinding Background}"
                         BorderBrush="{DynamicResource MaterialDesign.Brush.TabControl.Divider}"
                         BorderThickness="{TemplateBinding BorderThickness}"
@@ -872,7 +872,7 @@
             </wpf:ColorZone>
           </DockPanel>
           <ControlTemplate.Triggers>
-            <Trigger Property="wpf:ElevationAssist.Elevation" Value="Dp0">
+            <Trigger Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0">
               <Setter TargetName="DividerRect" Property="Visibility" Value="Visible" />
               <Setter TargetName="shadowCard" Property="Visibility" Value="Collapsed" />
             </Trigger>
@@ -917,7 +917,7 @@
       </Setter.Value>
     </Setter>
     <Setter Property="VerticalContentAlignment" Value="Top" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp0" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp0" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="{DynamicResource MaterialDesign.Brush.Button.Ripple}" />
   </Style>
 </ResourceDictionary>

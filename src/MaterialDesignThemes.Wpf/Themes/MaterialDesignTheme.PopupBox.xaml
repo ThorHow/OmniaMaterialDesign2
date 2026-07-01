@@ -100,7 +100,7 @@
                               Background="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=Background}"
                               BorderBrush="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=BorderBrush}"
                               BorderThickness="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=BorderThickness}"
-                              CornerRadius="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=(wpf:ButtonAssist.CornerRadius)}" />
+                              CornerRadius="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=(wpf:OMNIA_ButtonAssist.CornerRadius)}" />
 
                       <wpf:Ripple Padding="{TemplateBinding Padding}"
                                   ClipToBounds="True"
@@ -165,7 +165,7 @@
               </wpf:PopupEx.PlacementTarget>
               <wpf:Card Margin="{TemplateBinding PopupElevation, Converter={StaticResource ElevationMarginConverter}}"
                         Padding="{TemplateBinding Padding}"
-                        wpf:ElevationAssist.Elevation="{TemplateBinding PopupElevation}"
+                        wpf:OMNIA_ElevationAssist.Elevation="{TemplateBinding PopupElevation}"
                         Content="{TemplateBinding PopupContent}"
                         ContentTemplate="{TemplateBinding PopupContentTemplate}"
                         Foreground="{DynamicResource MaterialDesign.Brush.Foreground}"
@@ -182,7 +182,7 @@
               <Setter Property="Opacity" Value="0.38" />
             </Trigger>
             <Trigger Property="FlowDirection" Value="RightToLeft">
-              <Setter TargetName="PART_Popup" Property="HorizontalOffset" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:ElevationAssist.Elevation), Converter={StaticResource RtlElevationRadiusConverter}}" />
+              <Setter TargetName="PART_Popup" Property="HorizontalOffset" Value="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={StaticResource RtlElevationRadiusConverter}}" />
             </Trigger>
           </ControlTemplate.Triggers>
         </ControlTemplate>
@@ -290,7 +290,7 @@
                       </VisualStateManager.VisualStateGroups>
                       <AdornerDecorator CacheMode="{Binding RelativeSource={RelativeSource Self}, Path=(wpf:ShadowAssist.CacheMode)}">
                         <Ellipse x:Name="border"
-                                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=(wpf:ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
+                                 Effect="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=wpf:PopupBox}, Path=(wpf:OMNIA_ElevationAssist.Elevation), Converter={x:Static converters:ShadowConverter.Instance}}"
                                  Fill="{TemplateBinding Background}"
                                  Stroke="{TemplateBinding BorderBrush}"
                                  StrokeThickness="{TemplateBinding BorderThickness}" />
@@ -497,7 +497,7 @@
     <Setter Property="ToolTipService.IsEnabled" Value="False" />
     <Setter Property="ToolTipService.Placement" Value="Left" />
     <Setter Property="Width" Value="56" />
-    <Setter Property="wpf:ElevationAssist.Elevation" Value="Dp6" />
+    <Setter Property="wpf:OMNIA_ElevationAssist.Elevation" Value="Dp6" />
     <Setter Property="wpf:RippleAssist.Feedback" Value="White" />
     <Setter Property="wpf:RippleAssist.IsCentered" Value="True" />
     <Style.Triggers>
