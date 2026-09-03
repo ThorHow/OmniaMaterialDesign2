@@ -12,7 +12,7 @@
     <AssemblyVersion>$(MDIXVersion)</AssemblyVersion>
     <NoWarn>CS1591;CS1574</NoWarn>
     <DocumentationFile>bin\$(Configuration)\OMNIA_MaterialDesignThemes2.Wpf.xml</DocumentationFile>
-    <AssemblyOriginatorKeyFile>D:\00 NotOneDrive\06 Utveckling\OmniaMaterialDesign2\omnia.snk</AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyFile>C:\Users\thohov\source\repos\OmniaMaterialDesign2\omnia.snk</AssemblyOriginatorKeyFile>
     
     <!-- Package Properties -->
     <PackageId>OMNIA_MaterialDesignThemes2</PackageId>

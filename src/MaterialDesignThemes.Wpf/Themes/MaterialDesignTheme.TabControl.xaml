@@ -3,10 +3,10 @@
                     xmlns:converters="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters"
                     xmlns:convertersInternal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Converters.Internal"
                     xmlns:internal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Internal"
-                    xmlns:behaviorsInternal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Behaviors.Internal"
-                    xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
+                    xmlns:behaviorsInternal="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf.Behaviors.Internal"                    
                     xmlns:wpf="clr-namespace:OMNIA_MaterialDesignThemes2.Wpf">
-
+  <!--xmlns:b="http://schemas.microsoft.com/xaml/behaviors"-->
+  
   <ResourceDictionary.MergedDictionaries>
     <ResourceDictionary Source="pack://application:,,,/OMNIA_MaterialDesignThemes2.Wpf;component/Themes/MaterialDesignTheme.TextBlock.xaml" />
   </ResourceDictionary.MergedDictionaries>
@@ -50,13 +50,13 @@
                         wpf:ScrollViewerAssist.PaddingMode="{Binding Path=(wpf:ScrollViewerAssist.PaddingMode), RelativeSource={RelativeSource TemplatedParent}}"
                         HorizontalScrollBarVisibility="Hidden"
                         VerticalScrollBarVisibility="Hidden">
-            <b:Interaction.Behaviors>
+            <!--<b:Interaction.Behaviors>
               <behaviorsInternal:TabControlHeaderScrollBehavior x:Name="TabControlHeaderScrollBehavior"
                                                                 TabControl="{Binding RelativeSource={RelativeSource TemplatedParent}}"
                                                                 ScrollableContent="{Binding ElementName=ScrollableContent}"
                                                                 AdditionalHeaderPanelContentWidth="{Binding ElementName=AdditionalHeaderPanelContent, Path=ActualWidth}"
                                                                 NavigationPanelLeftWidth="{Binding ElementName=NavigationPanelLeft, Path=ActualWidth}"/>
-            </b:Interaction.Behaviors>
+            </b:Interaction.Behaviors>-->
             <internal:PaddedBringIntoViewStackPanel x:Name="ScrollableContent"
                                                     ScrollDirection="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(behaviorsInternal:TabControlHeaderScrollBehavior.ScrollDirection)}"
                                                     HeaderPadding="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:TabAssist.HeaderPadding)}"
@@ -112,7 +112,7 @@
                       Height="16"
                       Padding="0"
                       Margin="0,0,8,0"
-                      Command="{Binding ElementName=TabControlHeaderScrollBehavior, Path=PreviousTabCommand}"
+                     
                       Visibility="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:TabAssist.NavigationPanelPlacement), Converter={StaticResource RightPreviousTabControlNavButtonVisibilityConverter}}">
                 <wpf:PackIcon Kind="ChevronLeft" Width="12" Height="12" />
               </Button>
@@ -120,7 +120,7 @@
                       Width="16"
                       Height="16"
                       Padding="0"
-                      Command="{Binding ElementName=TabControlHeaderScrollBehavior, Path=NextTabCommand}"
+                     
                       Visibility="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:TabAssist.NavigationPanelPlacement), Converter={StaticResource RightNextTabControlNavButtonVisibilityConverter}}">
                 <wpf:PackIcon Kind="ChevronRight" Width="12" Height="12" />
               </Button>
@@ -150,7 +150,7 @@
                       Width="16"
                       Height="16"
                       Padding="0"
-                      Command="{Binding ElementName=TabControlHeaderScrollBehavior, Path=PreviousTabCommand}"
+
                       Visibility="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:TabAssist.NavigationPanelPlacement), Converter={StaticResource LeftPreviousTabControlNavButtonVisibilityConverter}}">
                 <wpf:PackIcon Kind="ChevronLeft" Width="12" Height="12" />
               </Button>
@@ -159,7 +159,7 @@
                       Height="16"
                       Padding="0"
                       Margin="8,0,0,0"
-                      Command="{Binding ElementName=TabControlHeaderScrollBehavior, Path=NextTabCommand}"
+
                       Visibility="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=(wpf:TabAssist.NavigationPanelPlacement), Converter={StaticResource LeftNextTabControlNavButtonVisibilityConverter}}">
                 <wpf:PackIcon Kind="ChevronRight" Width="12" Height="12" />
               </Button>

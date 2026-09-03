@@ -11,7 +11,7 @@
     <Description>Material Design in XAML Toolkit - Colors</Description>
     <Version>$(MDIXColorsVersion)</Version>
     <AssemblyVersion>$(MDIXColorsVersion)</AssemblyVersion>
-    <AssemblyOriginatorKeyFile>D:\00 NotOneDrive\06 Utveckling\OmniaMaterialDesign2\omnia.snk</AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyFile>C:\Users\thohov\source\repos\OmniaMaterialDesign2\omnia.snk</AssemblyOriginatorKeyFile>
     
     <!-- Package Properties -->
     <PackageId>OMNIA_MaterialDesignColors2</PackageId>
